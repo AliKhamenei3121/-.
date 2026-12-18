@@ -1,21 +1,21 @@
 <!DOCTYPE html>
-<html lang="es" data-theme="light">
+<html lang="es" data-theme="dark">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1.0,minimum-scale=1.0,maximum-scale=1.0,user-scalable=no,viewport-fit=cover">
 <meta name="HandheldFriendly" content="true">
-<title>Merkadito Karma — Catálogo Digital &amp; Membresías VIP</title>
-<meta name="description" content="Merkadito Karma: métodos exclusivos, clases VIP, bases de datos, scripts y herramientas digitales.">
+<title>Merkadito Karma — Catálogo Digital</title>
+<meta name="description" content="Merkadito Karma: métodos exclusivos y guías digitales verificadas.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Merkadito Karma">
-<meta property="og:title" content="Merkadito Karma — Catálogo Digital &amp; Membresías VIP">
-<meta property="og:description" content="Merkadito Karma: métodos exclusivos, clases VIP, bases de datos, scripts y herramientas digitales.">
+<meta property="og:title" content="Merkadito Karma — Catálogo Digital">
+<meta property="og:description" content="Merkadito Karma: métodos exclusivos y guías digitales verificadas.">
 <meta property="og:image" content="karmaaa.jpg">
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:alt" content="Merkadito Karma">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Merkadito Karma — Catálogo Digital &amp; Membresías VIP">
-<meta name="twitter:description" content="Merkadito Karma: métodos exclusivos, clases VIP, bases de datos, scripts y herramientas digitales.">
+<meta name="twitter:title" content="Merkadito Karma — Catálogo Digital">
+<meta name="twitter:description" content="Merkadito Karma: métodos exclusivos y guías digitales verificadas.">
 <meta name="twitter:image" content="karmaaa.jpg">
 <link rel="icon" type="image/jpeg" href="karmaaa.jpg">
 <link rel="shortcut icon" type="image/jpeg" href="karmaaa.jpg">
@@ -24,118 +24,112 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Great+Vibes&family=Playfair+Display:wght@700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-/* PALETA: CRIMSON SNOW */
+/* PALETA: NEGRO PURO CON ACENTOS CARMESÍ, DORADO CHAMPÁN Y AZUL TELEGRAM */
 :root{
-  --bg:#e8e6e6;--bg2:#f2f0f0;--card:#f9f8f8;--tx:#181414;--tx-soft:#3d3434;--mu:#6e6363;
-  --bd:rgba(24,20,20,.10);--bd-strong:rgba(24,20,20,.17);
-  --rose:#d91c2b;--pink:#ff2a3c;--rose-deep:#99111d;--rose-soft:rgba(217,28,43,.09);
-  --amber:#c59b57;--gold:#b08642;--grn:#257a5e;--wa:#1f8f54;--tg:#2b7fa8;
-  --sb-w:258px;--hd-h:106px;--sh:0 10px 28px rgba(24,20,20,.08);--sh-lg:0 20px 44px rgba(24,20,20,.15);
-  --input-bg:#e5e2e2;--pill-bg:#e4e0e0;--hd-bg:rgba(242,240,240,.97);
-}
-html[data-theme="dark"]{
-  --bg:#121010;--bg2:#191616;--card:#211d1d;--tx:#f0ecec;--tx-soft:#cfc6c6;--mu:#948888;
-  --bd:rgba(240,236,236,.09);--bd-strong:rgba(240,236,236,.16);
-  --rose:#ff2e3f;--pink:#ff5967;--rose-deep:#ff858f;--rose-soft:rgba(255,46,63,.16);
-  --amber:#d8b372;--gold:#d8b372;--grn:#3fa386;--wa:#28a866;--tg:#44a1cc;
-  --sh:0 12px 32px rgba(0,0,0,.48);--sh-lg:0 22px 52px rgba(0,0,0,.68);
-  --input-bg:#292424;--pill-bg:#292424;--hd-bg:rgba(22,19,19,.97);
+  --bg:#060608;--bg2:#0d0d11;--card:#141419;--tx:#f4f2f2;--tx-soft:#d2cbcb;--mu:#8f8787;
+  --bd:rgba(255,255,255,.08);--bd-strong:rgba(255,255,255,.15);
+  --rose:#e62235;--pink:#ff4757;--rose-deep:#ff6b78;--rose-soft:rgba(230,34,53,.14);
+  --amber:#d8b372;--gold:#d8b372;--grn:#2fa882;--tg:#29a9eb;--tg-deep:#1481ba;
+  --hd-h:104px;--sh:0 12px 34px rgba(0,0,0,.6);--sh-lg:0 24px 58px rgba(0,0,0,.8);
+  --input-bg:#1a1a21;--pill-bg:#1d1d24;--hd-bg:rgba(8,8,10,.94);
 }
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
 html,body{margin:0;padding:0;width:100%;max-width:100%;background:var(--bg);color:var(--tx);font-family:'Plus Jakarta Sans',system-ui,-apple-system,sans-serif;overflow-x:clip;overscroll-behavior-x:none;touch-action:pan-y;min-height:100vh;user-select:none;-webkit-user-select:none;-webkit-text-size-adjust:100%}
 input,textarea,select{user-select:text;-webkit-user-select:text;font-family:inherit}
 img,video{max-width:100%;display:block}
 a{color:inherit;text-decoration:none}
-button{font-family:inherit;cursor:pointer;border:none;border-radius:11px;padding:10px 16px;font-weight:700;font-size:13px;background:linear-gradient(135deg,var(--rose-deep),var(--rose));color:#fff;display:inline-flex;align-items:center;justify-content:center;gap:7px;transition:transform .16s ease,box-shadow .2s ease,opacity .2s ease}
-button:hover{transform:translateY(-1px);box-shadow:0 8px 20px rgba(153,17,29,.28)}
+button{font-family:inherit;cursor:pointer;border:none;border-radius:11px;padding:10px 16px;font-weight:700;font-size:13px;background:linear-gradient(135deg,#a81322,var(--rose));color:#fff;display:inline-flex;align-items:center;justify-content:center;gap:7px;transition:transform .16s ease,box-shadow .2s ease,opacity .2s ease}
+button:hover{transform:translateY(-1px);box-shadow:0 8px 22px rgba(230,34,53,.32)}
 button:active{transform:translateY(0)}
 button.g{background:var(--pill-bg);color:var(--tx);border:1px solid var(--bd);box-shadow:none}
-button.g:hover{border-color:var(--rose);color:var(--rose-deep)}
-button.gr{background:linear-gradient(135deg,#1f664f,#257a5e);color:#fff}
-button.on{background:var(--rose-soft);color:var(--rose-deep);border:1px solid rgba(217,28,43,.32)}
-.btn-link{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:10px 18px;border-radius:11px;font-weight:700;font-size:13px;cursor:pointer;transition:transform .16s ease,box-shadow .2s ease}
+button.g:hover{border-color:var(--rose);color:#fff}
+.btn-link{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:10px 18px;border-radius:11px;font-weight:700;font-size:13px;cursor:pointer;transition:transform .18s ease,box-shadow .22s ease,filter .2s ease}
 .btn-link:hover{transform:translateY(-1px)}
-.btn-tg-solid{background:linear-gradient(135deg,#1e6b92,#2b7fa8);color:#fff!important;box-shadow:0 8px 20px rgba(43,127,168,.24)}
-.btn-demo-live{background:var(--pill-bg);color:var(--tx)!important;border:1px solid var(--bd)}
+
+/* BOTÓN DE TELEGRAM MEJORADO (PILL MODERNA) */
+.btn-tg-pill{
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  padding:9px 18px;border-radius:999px;font-weight:700;font-size:12.5px;letter-spacing:.25px;
+  color:#fff!important;
+  background:linear-gradient(135deg,#1d8ac4 0%,#29a9eb 55%,#3cc0ff 100%);
+  border:1px solid rgba(255,255,255,.22);
+  box-shadow:0 6px 20px rgba(41,169,235,.32),inset 0 1px 0 rgba(255,255,255,.28);
+  transition:transform .2s ease,box-shadow .22s ease,filter .2s ease;
+}
+.btn-tg-pill:hover{transform:translateY(-1px) scale(1.02);box-shadow:0 10px 26px rgba(41,169,235,.48);filter:brightness(1.06)}
+.btn-tg-pill .tg-dot{width:7px;height:7px;border-radius:50%;background:#b8f3ff;box-shadow:0 0 8px #b8f3ff}
+.btn-tg-solid{background:linear-gradient(135deg,var(--tg-deep),var(--tg));color:#fff!important;box-shadow:0 8px 22px rgba(41,169,235,.28);border:1px solid rgba(255,255,255,.16)}
+.btn-tg-solid:hover{filter:brightness(1.06);box-shadow:0 10px 26px rgba(41,169,235,.42)}
+
 .ico{width:17px;height:17px;display:inline-flex;align-items:center;justify-content:center;flex-shrink:0}
 .ico svg{width:100%;height:100%;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .ico.rose{color:var(--rose)}.ico.tg-c{color:var(--tg)}
 
-/* NIEVE ULTRA-SUTIL */
-#winterSnow{position:fixed;inset:0;width:100vw;height:100vh;pointer-events:none;z-index:700;opacity:.68}
-html[data-theme="dark"] #winterSnow{opacity:.48}
-
-/* HEADER */
-header{position:sticky;top:0;z-index:820;background:var(--hd-bg);border-bottom:1px solid var(--bd)}
-header::before{content:"";position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,transparent 0%,var(--rose) 28%,var(--amber) 50%,var(--rose) 72%,transparent 100%);opacity:.85;z-index:5;pointer-events:none}
-.xmas-subtle-tag{display:inline-flex;align-items:center;gap:5px;padding:2px 9px;border-radius:999px;background:rgba(197,155,87,.12);border:1px solid rgba(197,155,87,.35);color:var(--gold);font-size:9.5px;font-weight:800;letter-spacing:.9px;text-transform:uppercase;white-space:nowrap}
+/* NIEVE ULTRA-SUTIL SOBRE FONDO NEGRO */
+#winterSnow{position:fixed;inset:0;width:100vw;height:100vh;pointer-events:none;z-index:700;opacity:.42}
 
 /* ESCUDO DE SEGURIDAD */
-.sec-shield{position:fixed;inset:0;z-index:9999;background:rgba(16,12,12,.9);display:none;align-items:center;justify-content:center;padding:20px}
+.sec-shield{position:fixed;inset:0;z-index:9999;background:rgba(4,4,6,.92);display:none;align-items:center;justify-content:center;padding:20px;backdrop-filter:blur(6px)}
 .sec-shield.on{display:flex;animation:fadeModal .2s ease}
 @keyframes fadeModal{from{opacity:0;transform:scale(.97)}to{opacity:1;transform:scale(1)}}
-.sec-shield-box{position:relative;width:100%;max-width:420px;margin:auto;background:radial-gradient(circle at 50% 0%,rgba(217,28,43,.22),transparent 65%),linear-gradient(165deg,#211818 0%,#100c0c 100%);border:1px solid rgba(217,28,43,.32);border-radius:24px;padding:32px 28px 26px;text-align:center;color:#f0ecec;box-shadow:0 28px 80px rgba(0,0,0,.78);overflow:hidden}
-.sec-shield-box::before{content:"";position:absolute;top:0;left:18%;right:18%;height:2px;background:linear-gradient(90deg,transparent,var(--rose),var(--amber),transparent)}
-.sec-shield-logo{width:76px;height:76px;margin:0 auto 16px;border-radius:20px;background:#140f0f;border:1px solid rgba(217,28,43,.35);padding:4px;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.sec-shield-box{position:relative;width:100%;max-width:420px;margin:auto;background:radial-gradient(circle at 50% 0%,rgba(230,34,53,.2),transparent 65%),linear-gradient(165deg,#18181f 0%,#0b0b0f 100%);border:1px solid rgba(230,34,53,.32);border-radius:24px;padding:32px 28px 26px;text-align:center;color:#f4f2f2;box-shadow:0 28px 80px rgba(0,0,0,.85);overflow:hidden}
+.sec-shield-logo{width:76px;height:76px;margin:0 auto 16px;border-radius:20px;background:#0d0d11;border:1px solid rgba(230,34,53,.38);padding:4px;display:flex;align-items:center;justify-content:center;overflow:hidden}
 .sec-shield-logo img{width:100%;height:100%;object-fit:cover;border-radius:14px}
-.dev-lock-pill{display:inline-flex;align-items:center;gap:7px;padding:5px 13px;border-radius:999px;background:rgba(217,28,43,.18);border:1px solid rgba(217,28,43,.38);color:#ffd6da;font-size:10.5px;font-weight:800;letter-spacing:1.1px;text-transform:uppercase;margin-bottom:12px}
+.dev-lock-pill{display:inline-flex;align-items:center;gap:7px;padding:5px 13px;border-radius:999px;background:rgba(230,34,53,.18);border:1px solid rgba(230,34,53,.38);color:#ffd6da;font-size:10.5px;font-weight:800;letter-spacing:1.1px;text-transform:uppercase;margin-bottom:12px}
 
 /* TOASTS */
 .toast-box{position:fixed;bottom:20px;right:20px;z-index:9500;display:flex;flex-direction:column;gap:8px;pointer-events:none}
 .toast{background:var(--card);color:var(--tx);border:1px solid var(--bd-strong);padding:11px 16px;border-radius:12px;font-size:13px;font-weight:600;box-shadow:var(--sh-lg);display:flex;align-items:center;gap:9px;animation:fadeModal .2s ease}
 
-/* HEADER BARS */
-.hd-top-strip{display:flex;align-items:center;justify-content:space-between;height:36px;padding:0 22px;border-bottom:1px solid var(--bd);font-size:11.5px;background:var(--bg2)}
-.hd-strip-tabs{display:flex;align-items:center;height:100%;gap:2px;overflow-x:auto;scrollbar-width:none}
+/* HEADER LIMPIO (SIN RAYITAS DECORATIVAS NI BORDES) */
+header{position:sticky;top:0;z-index:820;background:var(--hd-bg);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.xmas-subtle-tag{display:inline-flex;align-items:center;gap:5px;padding:3px 10px;border-radius:999px;background:rgba(216,179,114,.1);border:1px solid rgba(216,179,114,.28);color:var(--gold);font-size:9.5px;font-weight:800;letter-spacing:.9px;text-transform:uppercase;white-space:nowrap}
+
+.hd-top-strip{display:flex;align-items:center;justify-content:space-between;height:36px;padding:0 28px;background:transparent}
+.hd-strip-tabs{display:flex;align-items:center;height:100%;gap:6px;overflow-x:auto;scrollbar-width:none}
 .hd-strip-tabs::-webkit-scrollbar{display:none}
-.hd-strip-tab{height:100%;padding:0 13px;display:inline-flex;align-items:center;gap:6px;font-weight:700;letter-spacing:.65px;text-transform:uppercase;font-size:10.5px;color:var(--mu);border-bottom:2px solid transparent;cursor:pointer;transition:.18s;white-space:nowrap}
-.hd-strip-tab:hover,.hd-strip-tab.act{color:var(--tx);border-bottom-color:var(--rose)}
-.hd-strip-utils{display:flex;align-items:center;gap:6px;flex-shrink:0}
-.hd-util-ico{width:28px;height:28px;border-radius:8px;background:transparent;color:var(--tx-soft);padding:0;display:inline-flex;align-items:center;justify-content:center;border:1px solid transparent;box-shadow:none}
-.hd-util-ico:hover{background:var(--pill-bg);color:var(--rose-deep);transform:none;box-shadow:none}
+.hd-strip-tab{height:26px;padding:0 13px;border-radius:999px;display:inline-flex;align-items:center;gap:6px;font-weight:700;letter-spacing:.7px;text-transform:uppercase;font-size:10.5px;color:var(--mu);cursor:pointer;transition:.18s;white-space:nowrap}
+.hd-strip-tab:hover{color:var(--tx);background:rgba(255,255,255,.06)}
+.hd-strip-tab.act{color:#fff;background:var(--rose-soft)}
+.hd-strip-utils{display:flex;align-items:center;gap:8px;flex-shrink:0}
 
-.hd-main-bar{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:12px;height:70px;padding:0 22px}
+.hd-main-bar{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:14px;height:68px;padding:0 28px}
 .hd-left{display:flex;align-items:center;gap:10px;position:relative}
-.icon-btn{width:38px;height:38px;padding:0;border-radius:10px;background:var(--pill-bg);color:var(--tx);border:1px solid var(--bd);box-shadow:none;flex-shrink:0}
-.icon-btn:hover{border-color:var(--rose);color:var(--rose-deep);box-shadow:none}
 
-/* FIRMA Y LOGO DE MARCA: MERKADITO KARMA */
-.hd-center-brand{display:inline-flex;align-items:center;justify-content:center;gap:10px;cursor:pointer;padding:0 10px;user-select:none;overflow:visible}
-.brand-logo-img{width:38px;height:38px;border-radius:10px;object-fit:cover;border:1.5px solid rgba(217,28,43,.45);box-shadow:0 4px 12px rgba(217,28,43,.22);flex-shrink:0}
-.brand-signature{display:inline-flex;align-items:center;line-height:1;overflow:visible;transition:transform .22s ease,opacity .22s ease}
-.brand-signature:hover{opacity:.95;transform:translateY(-1px) scale(1.015)}
-.brand-wordmark{display:inline-flex;align-items:center;gap:9px;overflow:visible}
+/* FIRMA TIPOGRÁFICA DE LUJO: MERKADITO KARMA (SIN LOGO NI LÍNEA DIVISORIA) */
+.hd-center-brand{display:inline-flex;align-items:center;justify-content:center;cursor:pointer;padding:0 10px;user-select:none}
+.brand-wordmark{display:inline-flex;align-items:baseline;gap:11px;transition:transform .22s ease,filter .22s ease}
+.hd-center-brand:hover .brand-wordmark{transform:translateY(-1px) scale(1.02);filter:drop-shadow(0 0 18px rgba(230,34,53,.35))}
 .brand-name{
-  display:inline-block;
   font-family:'Great Vibes','Playfair Display',cursive;
   font-weight:400;
-  font-size:38px;
-  letter-spacing:.4px;
-  line-height:1.35;
-  padding:6px 8px 8px;
-  margin:-4px -6px;
-  color:#99111d;
-  background:linear-gradient(135deg,#181414 0%,#99111d 42%,#d91c2b 78%,#7a0d17 100%);
-  -webkit-background-clip:text;
-  background-clip:text;
-  -webkit-text-fill-color:transparent;
-  filter:drop-shadow(0 2px 8px rgba(217,28,43,.16));
-}
-html[data-theme="dark"] .brand-name{
-  background:linear-gradient(135deg,#ffffff 0%,#ffd6da 35%,#ff4757 72%,#d91c2b 100%);
+  font-size:44px;
+  line-height:1.15;
+  letter-spacing:.5px;
+  background:linear-gradient(135deg,#ffffff 0%,#ffe3e6 36%,#ff4757 74%,#c91527 100%);
   -webkit-background-clip:text;
   background-clip:text;
   -webkit-text-fill-color:transparent;
 }
-.brand-divider{width:1.5px;height:20px;background:linear-gradient(180deg,transparent,var(--amber),var(--rose),transparent);align-self:center;border-radius:2px;opacity:.92}
-.brand-inc{font-family:'Cinzel',serif;font-weight:800;font-size:12px;letter-spacing:2.8px;text-transform:uppercase;color:#231b1b;align-self:center;padding-top:1px}
-html[data-theme="dark"] .brand-inc{color:#f0ecec}
+.brand-inc{
+  font-family:'Cinzel',serif;
+  font-weight:800;
+  font-size:14px;
+  letter-spacing:4.5px;
+  text-transform:uppercase;
+  background:linear-gradient(135deg,#f5dfb6 0%,#d8b372 60%,#b08642 100%);
+  -webkit-background-clip:text;
+  background-clip:text;
+  -webkit-text-fill-color:transparent;
+  transform:translateY(-2px);
+}
 
 /* BUSCADOR EN VIVO */
-.search-wrap{position:relative;flex:1;max-width:290px}
-.search-editorial{display:flex;align-items:center;gap:8px;height:38px;padding:0 12px;border-radius:10px;border:1px solid var(--bd-strong);background:var(--card);width:100%;transition:border-color .2s,box-shadow .2s}
+.search-wrap{position:relative;flex:1;max-width:300px}
+.search-editorial{display:flex;align-items:center;gap:8px;height:40px;padding:0 14px;border-radius:999px;border:1px solid var(--bd-strong);background:var(--card);width:100%;transition:border-color .2s,box-shadow .2s}
 .search-editorial:focus-within{border-color:var(--rose);box-shadow:0 0 0 3px var(--rose-soft)}
 .search-editorial input{border:none;background:transparent;color:var(--tx);font-size:13px;width:100%;outline:none}
+.search-editorial input::placeholder{color:var(--mu)}
 .search-editorial input::-webkit-search-decoration,.search-editorial input::-webkit-search-cancel-button{-webkit-appearance:none;appearance:none;display:none}
 .search-clear-btn{background:transparent;color:var(--mu);padding:2px;font-size:14px;box-shadow:none;display:none}
 .search-clear-btn.on{display:inline-flex}
@@ -144,7 +138,7 @@ html[data-theme="dark"] .brand-inc{color:#f0ecec}
 .ls-head{display:flex;align-items:center;justify-content:space-between;padding:4px 8px 8px;font-size:10.5px;font-weight:800;text-transform:uppercase;letter-spacing:.7px;color:var(--mu);border-bottom:1px solid var(--bd);margin-bottom:6px}
 .ls-item{display:flex;align-items:center;gap:10px;padding:8px;border-radius:11px;cursor:pointer;transition:background .15s}
 .ls-item:hover{background:var(--pill-bg)}
-.ls-thumb{width:46px;height:46px;border-radius:9px;overflow:hidden;background:#1c1616;flex-shrink:0;display:flex;align-items:center;justify-content:center;color:#ff858f}
+.ls-thumb{width:46px;height:46px;border-radius:9px;overflow:hidden;background:#0b0b0e;flex-shrink:0}
 .ls-thumb img{width:100%;height:100%;object-fit:cover}
 .ls-meta{min-width:0;flex:1}
 .ls-title{font-size:12.5px;font-weight:800;color:var(--tx);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
@@ -153,243 +147,133 @@ html[data-theme="dark"] .brand-inc{color:#f0ecec}
 .ls-empty{padding:18px 10px;text-align:center;font-size:12.5px;color:var(--mu)}
 
 .hd-right{display:flex;align-items:center;justify-content:flex-end;gap:10px}
-.btn-cta-contrast{padding:8px 14px;font-size:12px;border-radius:9px}
 
-/* LAYOUT Y SIDEBAR */
-.layout{display:block;min-height:calc(100vh - var(--hd-h))}
-.sidebar{position:fixed;top:var(--hd-h);left:0;bottom:0;width:var(--sb-w);background:var(--bg2);border-right:1px solid var(--bd);padding:14px 13px 34px;display:flex;flex-direction:column;gap:4px;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;transition:transform .22s ease;z-index:760}
-.sidebar::-webkit-scrollbar{width:4px}
-.sidebar::-webkit-scrollbar-thumb{background:var(--bd-strong);border-radius:999px}
-body.sb-collapsed .sidebar{transform:translateX(-100%)}
-.sb-item{display:flex;align-items:center;gap:11px;padding:9px 11px;border-radius:10px;font-size:13px;font-weight:600;color:var(--tx-soft);cursor:pointer;transition:.16s}
-.sb-item:hover{background:var(--pill-bg);color:var(--tx)}
-.sb-item.act{background:var(--rose-soft);color:var(--rose-deep);font-weight:700}
-.sb-ico{width:17px;height:17px;display:inline-flex;align-items:center;justify-content:center;flex-shrink:0}
-.sb-ico svg{width:100%;height:100%;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
-.sb-hr{border:none;border-top:1px solid var(--bd);margin:8px 4px}
-.sb-panel{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:12px;margin-top:6px}
-.sb-panel-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:6px}
-.sb-panel-title{display:flex;align-items:center;gap:7px;font-size:12.5px;font-weight:800}
-.sb-panel p{margin:0 0 10px;font-size:11.5px;color:var(--mu);line-height:1.45}
-.sb-links-list{display:flex;flex-direction:column;gap:6px}
-.sb-action-row{display:flex;align-items:center;justify-content:space-between;padding:8px 10px;border-radius:9px;background:var(--pill-bg);border:1px solid var(--bd);font-size:12px;font-weight:700;transition:.16s}
-.sb-action-row:hover{border-color:var(--tg);color:var(--tg)}
-.sb-action-left{display:flex;align-items:center;gap:8px}
-.sb-foot{margin-top:auto;padding:14px 6px 6px;font-size:11px;color:var(--mu);text-align:center;line-height:1.5}
-
-/* MAIN */
-main{margin-left:var(--sb-w);width:calc(100% - var(--sb-w));min-width:0;padding:20px 28px 92px;transition:margin-left .22s ease,width .22s ease;position:relative;z-index:2}
-body.sb-collapsed main{margin-left:0;width:100%}
-.main-inner{max-width:1340px;margin:0 auto}
-.sec-label{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:26px 0 14px;padding-bottom:8px;border-bottom:1px solid var(--bd)}
-.sec-label h3{margin:0;font-size:15px;font-weight:800;letter-spacing:.45px;text-transform:uppercase;color:var(--rose-deep)}
+/* CONTENIDO A ANCHO COMPLETO (SIN SIDEBAR) */
+main{width:100%;min-width:0;padding:18px 32px 92px;position:relative;z-index:2}
+.main-inner{max-width:1360px;margin:0 auto}
+.sec-label{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:28px 0 14px;padding-bottom:10px;border-bottom:1px solid var(--bd)}
+.sec-label h3{margin:0;font-size:15px;font-weight:800;letter-spacing:.6px;text-transform:uppercase;color:#fff}
 .sec-label-right{display:flex;align-items:center;gap:10px}
-.sec-sub-info{font-size:12px;font-weight:600;color:var(--mu)}
+.sec-sub-info{font-size:12px;font-weight:600;color:var(--amber)}
 
 /* CARRUSEL 3D COVERFLOW */
-.coverflow-section{position:relative;margin-bottom:14px}
+.coverflow-section{position:relative;margin-bottom:24px}
 .coverflow-viewport{position:relative;height:365px;perspective:1300px;display:flex;align-items:center;justify-content:center;overflow:hidden;touch-action:pan-y}
 .coverflow-viewport.is-poster-stage{height:430px}
-.cf-card{position:absolute;width:305px;background:var(--card);border:1px solid var(--bd-strong);border-radius:18px;overflow:hidden;box-shadow:var(--sh-lg);transition:transform .44s cubic-bezier(.22,1,.36,1),opacity .38s ease;cursor:pointer;will-change:transform,opacity}
-.cf-card.is-poster-cf{width:255px}
-.cf-card.pos-center{transform:translate3d(0,0,0) scale(1);opacity:1;z-index:10;border-color:rgba(217,28,43,.45);box-shadow:0 22px 48px rgba(24,14,14,.18),0 0 0 1px rgba(197,155,87,.22)}
-.cf-card.pos-left{transform:translate3d(-255px,0,-140px) rotateY(16deg) scale(.87);opacity:.82;z-index:7}
-.cf-card.pos-right{transform:translate3d(255px,0,-140px) rotateY(-16deg) scale(.87);opacity:.82;z-index:7}
-.cf-card.pos-far-left{transform:translate3d(-445px,0,-260px) rotateY(24deg) scale(.74);opacity:.42;z-index:4}
-.cf-card.pos-far-right{transform:translate3d(445px,0,-260px) rotateY(-24deg) scale(.74);opacity:.42;z-index:4}
+.cf-card{position:absolute;width:315px;background:var(--card);border:1px solid var(--bd-strong);border-radius:18px;overflow:hidden;box-shadow:var(--sh-lg);transition:transform .44s cubic-bezier(.22,1,.36,1),opacity .38s ease,border-color .25s ease;cursor:pointer;will-change:transform,opacity}
+.cf-card.is-poster-cf{width:262px}
+.cf-card.pos-center{transform:translate3d(0,0,0) scale(1);opacity:1;z-index:10;border-color:rgba(230,34,53,.52);box-shadow:0 24px 56px rgba(0,0,0,.85),0 0 0 1px rgba(216,179,114,.18)}
+.cf-card.pos-left{transform:translate3d(-275px,0,-140px) rotateY(15deg) scale(.87);opacity:.78;z-index:7}
+.cf-card.pos-right{transform:translate3d(275px,0,-140px) rotateY(-15deg) scale(.87);opacity:.78;z-index:7}
+.cf-card.pos-far-left{transform:translate3d(-470px,0,-260px) rotateY(22deg) scale(.74);opacity:.38;z-index:4}
+.cf-card.pos-far-right{transform:translate3d(470px,0,-260px) rotateY(-22deg) scale(.74);opacity:.38;z-index:4}
 .cf-card.pos-hidden{transform:translate3d(0,0,-360px) scale(.6);opacity:0;pointer-events:none;z-index:1}
 
-.cf-media{position:relative;height:182px;background:#1c1515;overflow:hidden}
-.cf-card.is-poster-cf .cf-media{height:265px}
+.cf-media{position:relative;height:185px;background:#0a0a0d;overflow:hidden}
+.cf-card.is-poster-cf .cf-media{height:270px}
 .cf-media img{width:100%;height:100%;object-fit:cover;transition:transform .4s ease}
 .cf-card.pos-center:hover .cf-media img{transform:scale(1.04)}
-.card-cat-pill{position:absolute;top:10px;left:10px;z-index:3;padding:4px 10px;border-radius:999px;background:rgba(24,16,16,.86);color:#f0ecec;font-size:10.5px;font-weight:800;letter-spacing:.4px;border:1px solid rgba(197,155,87,.32)}
-.cf-price-badge{position:absolute;top:10px;right:10px;z-index:3;padding:4px 10px;border-radius:999px;background:linear-gradient(135deg,var(--rose-deep),var(--rose));color:#fff;font-size:11px;font-weight:800}
-
-.cf-rich-media{position:relative;height:185px;background:#181212;overflow:hidden}
-.cf-rich-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:contrast(1.05) saturate(.92);transition:transform .4s ease}
-.cf-card.pos-center:hover .cf-rich-bg{transform:scale(1.04)}
-.cf-rich-overlay{position:absolute;inset:0;background:linear-gradient(180deg,rgba(24,14,14,.22) 0%,rgba(24,14,14,.44) 55%,rgba(24,14,14,.88) 100%)}
-.cf-rich-icon{position:absolute;bottom:12px;left:12px;z-index:3;width:38px;height:38px;border-radius:11px;background:rgba(24,14,14,.86);border:1px solid rgba(197,155,87,.34);color:var(--amber);display:flex;align-items:center;justify-content:center}
-.cf-rich-icon.edu{color:#ff858f}.cf-rich-icon.med{color:#5ab89c}
-.cf-rich-spec{position:absolute;bottom:14px;right:12px;z-index:3;padding:4px 9px;border-radius:7px;background:rgba(24,14,14,.86);border:1px solid rgba(255,255,255,.16);color:#f0ecec;font-size:10.5px;font-weight:700}
-
-.cf-db-split{position:relative;height:185px;display:grid;grid-template-columns:1fr 1fr;background:#141010;overflow:hidden}
-.cf-db-split.reverse .cf-db-art{order:2}.cf-db-split.reverse .cf-db-sample{order:1}
-.cf-db-art,.cf-db-sample{position:relative;height:100%;overflow:hidden}
-.cf-db-art img,.cf-db-sample img{width:100%;height:100%;object-fit:cover}
-.cf-db-sample::after{content:"MUESTRA REAL";position:absolute;bottom:8px;right:8px;padding:3px 7px;border-radius:6px;background:var(--grn);color:#fff;font-size:9px;font-weight:800;letter-spacing:.5px}
+.card-cat-pill{position:absolute;top:10px;left:10px;z-index:3;padding:4px 10px;border-radius:999px;background:rgba(10,10,14,.86);color:#f4f2f2;font-size:10.5px;font-weight:800;letter-spacing:.4px;border:1px solid rgba(216,179,114,.32)}
+.cf-price-badge{position:absolute;top:10px;right:10px;z-index:3;padding:4px 10px;border-radius:999px;background:linear-gradient(135deg,#a81322,var(--rose));color:#fff;font-size:11px;font-weight:800}
 
 .card-body{padding:14px 15px 15px}
-.card-title{margin:0 0 6px;font-size:14.5px;font-weight:800;line-height:1.25;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.card-title{margin:0 0 6px;font-size:14.5px;font-weight:800;color:#fff;line-height:1.25;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .card-desc{margin:0 0 12px;font-size:12.2px;color:var(--mu);line-height:1.42;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:34px}
 .card-footer{display:flex;align-items:center;justify-content:space-between;padding-top:9px;border-top:1px solid var(--bd);font-size:11.5px;font-weight:700}
-.card-status-txt{color:var(--rose)}.card-cta-txt{color:var(--tx)}
+.card-status-txt{color:var(--rose-deep)}.card-cta-txt{color:#fff}
 
-.cf-nav-bar{display:flex;align-items:center;justify-content:center;gap:14px;margin-top:4px}
+.cf-nav-bar{display:flex;align-items:center;justify-content:center;gap:14px;margin-top:6px}
 .cf-circle-btn{width:34px;height:34px;padding:0;border-radius:50%;background:var(--card);color:var(--tx);border:1px solid var(--bd-strong);box-shadow:var(--sh)}
-.cf-circle-btn:hover{border-color:var(--rose);color:var(--rose-deep)}
+.cf-circle-btn:hover{border-color:var(--rose);color:#fff}
 .car-dots{display:flex;align-items:center;gap:6px;flex-wrap:wrap;justify-content:center}
 .car-dot{width:7px;height:7px;border-radius:999px;background:var(--bd-strong);cursor:pointer;transition:width .25s ease,background .25s ease}
 .car-dot.act{width:22px;background:linear-gradient(90deg,var(--rose),var(--amber))}
 
-/* DETALLE HERO */
-.detalle-hero-card{display:grid;grid-template-columns:1.1fr 1fr;background:var(--card);border:1px solid var(--bd-strong);border-radius:20px;overflow:hidden;box-shadow:var(--sh);cursor:pointer;transition:transform .2s ease}
-.detalle-hero-card:hover{transform:translateY(-2px)}
-.detalle-video-box{position:relative;min-height:270px;background:#100c0c;overflow:hidden}
-.detalle-video-box video{width:100%;height:100%;object-fit:cover}
-.video-top-badges{position:absolute;top:12px;left:12px;right:12px;z-index:4;display:flex;align-items:center;justify-content:space-between;gap:8px}
-.poster-cat-pill{padding:5px 11px;border-radius:999px;background:rgba(16,12,12,.86);color:#f0ecec;font-size:10.5px;font-weight:800;border:1px solid rgba(197,155,87,.32)}
-.audio-toggle-btn{padding:6px 12px;border-radius:999px;background:rgba(16,12,12,.86);border:1px solid rgba(255,255,255,.22);color:#fff;font-size:11px;box-shadow:none}
-.detalle-info-side{padding:24px;display:flex;flex-direction:column;justify-content:space-between;gap:16px}
-.edition-pill{padding:4px 11px;border-radius:999px;background:var(--pill-bg);border:1px solid var(--bd);font-size:11px;font-weight:700;color:var(--tx-soft)}
-.tag{display:inline-flex;align-items:center;padding:4px 10px;border-radius:999px;font-size:11px;font-weight:800}
-.tag.vip{background:var(--rose-soft);color:var(--rose-deep);border:1px solid rgba(217,28,43,.28)}
-.detalle-price-row{display:flex;align-items:baseline;gap:5px}
-.detalle-price-big{font-size:32px;font-weight:800;color:var(--tx)}
-.detalle-actions-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
-
-/* VISTAS DE DETALLE Y COMPROBANTE */
+/* VISTAS DE DETALLE Y REFERENCIAS */
 .watch-topbar{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:16px}
 .btn-back{background:var(--card);color:var(--tx);border:1px solid var(--bd-strong);padding:8px 14px;border-radius:10px;font-size:12.5px;box-shadow:none}
-.btn-back:hover{border-color:var(--rose);color:var(--rose-deep)}
-.sec{display:grid;grid-template-columns:minmax(0,1fr) 285px;gap:20px;align-items:start}
+.btn-back:hover{border-color:var(--rose);color:#fff}
+.sec{display:grid;grid-template-columns:minmax(0,1fr) 295px;gap:20px;align-items:start}
 
-.refs-hero-luxury{position:relative;overflow:hidden;background:radial-gradient(circle at 90% 10%,rgba(217,28,43,.09),transparent 55%),linear-gradient(180deg,#f9f8f8 0%,#ece8e8 100%);border:1px solid var(--bd-strong);border-radius:22px;padding:28px 30px;margin-bottom:22px;display:flex;align-items:center;justify-content:space-between;gap:22px;flex-wrap:wrap;color:var(--tx);box-shadow:var(--sh)}
-.refs-hero-luxury::before{content:"";position:absolute;top:0;left:8%;right:8%;height:2px;background:linear-gradient(90deg,transparent,var(--rose),var(--amber),transparent);opacity:.82}
+.refs-hero-luxury{position:relative;overflow:hidden;background:radial-gradient(circle at 88% 15%,rgba(230,34,53,.14),transparent 55%),linear-gradient(145deg,#15151b 0%,#0b0b0f 100%);border:1px solid var(--bd-strong);border-radius:22px;padding:28px 30px;margin-bottom:22px;display:flex;align-items:center;justify-content:space-between;gap:22px;flex-wrap:wrap;color:#fff;box-shadow:var(--sh)}
 .refs-hero-left{max-width:680px}
-.refs-hero-pill{display:inline-flex;align-items:center;gap:7px;padding:5px 13px;border-radius:999px;background:var(--rose-soft);border:1px solid rgba(217,28,43,.24);color:var(--rose-deep);font-size:10.5px;font-weight:800;letter-spacing:1.1px;text-transform:uppercase;margin-bottom:10px}
-.refs-hero-luxury h2{margin:0 0 8px;font-family:'Playfair Display','Cinzel',serif;font-size:27px;font-weight:800;color:var(--rose-deep)}
-.refs-hero-luxury p{margin:0;font-size:13.5px;color:var(--mu);line-height:1.58}
-html[data-theme="dark"] .refs-hero-luxury{background:radial-gradient(circle at 88% 15%,rgba(255,46,63,.16),transparent 52%),linear-gradient(145deg,#211b1b 0%,#120f0f 100%);border-color:rgba(197,155,87,.26);color:#f0ecec}
-html[data-theme="dark"] .refs-hero-luxury h2{color:#fff}
-html[data-theme="dark"] .refs-hero-luxury p{color:#c9bfbf}
+.refs-hero-pill{display:inline-flex;align-items:center;gap:7px;padding:5px 13px;border-radius:999px;background:var(--rose-soft);border:1px solid rgba(230,34,53,.28);color:var(--rose-deep);font-size:10.5px;font-weight:800;letter-spacing:1.1px;text-transform:uppercase;margin-bottom:10px}
+.refs-hero-luxury h2{margin:0 0 8px;font-family:'Playfair Display','Cinzel',serif;font-size:27px;font-weight:800;color:#fff}
+.refs-hero-luxury p{margin:0;font-size:13.5px;color:var(--tx-soft);line-height:1.58}
 
 .ref-carousel-box{background:var(--card);border:1px solid var(--bd-strong);border-radius:22px;padding:20px 22px 24px;margin-bottom:20px;box-shadow:var(--sh)}
 .ref-carousel-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:18px;padding-bottom:12px;border-bottom:1px solid var(--bd)}
-.ref-carousel-head h3{margin:0;font-size:14.5px;font-weight:800;letter-spacing:.55px;text-transform:uppercase;display:flex;align-items:center;gap:8px;color:var(--rose-deep)}
+.ref-carousel-head h3{margin:0;font-size:14.5px;font-weight:800;letter-spacing:.55px;text-transform:uppercase;display:flex;align-items:center;gap:8px;color:#fff}
 .ref-carousel-controls{display:flex;align-items:center;gap:8px}
 .ref-track{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;scrollbar-width:none;-webkit-overflow-scrolling:touch;padding-bottom:4px}
 .ref-track::-webkit-scrollbar{display:none}
-.pay-voucher-card{flex:0 0 calc(50% - 9px);scroll-snap-align:start;background:var(--bg);border:1px solid var(--bd-strong);border-radius:20px;overflow:hidden;display:flex;flex-direction:column;transition:border-color .22s ease,transform .22s ease,box-shadow .22s ease}
+.pay-voucher-card{flex:0 0 calc(50% - 9px);scroll-snap-align:start;background:#0d0d11;border:1px solid var(--bd-strong);border-radius:20px;overflow:hidden;display:flex;flex-direction:column;transition:border-color .22s ease,transform .22s ease,box-shadow .22s ease}
 .pay-voucher-card:hover{border-color:var(--rose);transform:translateY(-3px);box-shadow:var(--sh-lg)}
-.pay-voucher-stage{position:relative;height:360px;padding:16px;background:radial-gradient(circle at 50% 25%,rgba(217,28,43,.16),transparent 68%),#161212;display:flex;align-items:center;justify-content:center;cursor:pointer;overflow:hidden;border-bottom:1px solid var(--bd)}
-.pay-voucher-stage img{width:auto;height:100%;max-width:100%;object-fit:contain;border-radius:14px;box-shadow:0 14px 34px rgba(0,0,0,.55);transition:transform .3s ease}
+.pay-voucher-stage{position:relative;height:360px;padding:16px;background:radial-gradient(circle at 50% 25%,rgba(230,34,53,.14),transparent 68%),#070709;display:flex;align-items:center;justify-content:center;cursor:pointer;overflow:hidden;border-bottom:1px solid var(--bd)}
+.pay-voucher-stage img{width:auto;height:100%;max-width:100%;object-fit:contain;border-radius:14px;box-shadow:0 14px 34px rgba(0,0,0,.7);transition:transform .3s ease}
 .pay-voucher-card:hover .pay-voucher-stage img{transform:scale(1.03)}
-.pay-stage-badge{position:absolute;top:12px;left:12px;padding:4px 10px;border-radius:999px;background:rgba(37,122,94,.92);color:#fff;font-size:10px;font-weight:800;letter-spacing:.5px}
-.pay-zoom-badge{position:absolute;bottom:12px;right:12px;padding:5px 10px;border-radius:999px;background:rgba(16,12,12,.86);border:1px solid rgba(255,255,255,.18);color:#fff;font-size:10.5px;font-weight:700}
+.pay-stage-badge{position:absolute;top:12px;left:12px;padding:4px 10px;border-radius:999px;background:rgba(47,168,130,.92);color:#fff;font-size:10px;font-weight:800;letter-spacing:.5px}
+.pay-zoom-badge{position:absolute;bottom:12px;right:12px;padding:5px 10px;border-radius:999px;background:rgba(10,10,14,.86);border:1px solid rgba(255,255,255,.18);color:#fff;font-size:10.5px;font-weight:700}
 .pay-voucher-body{padding:16px 18px;display:flex;flex-direction:column;gap:6px}
-.pay-voucher-body h4{margin:0;font-size:15.5px;font-weight:800;color:var(--tx)}
+.pay-voucher-body h4{margin:0;font-size:15.5px;font-weight:800;color:#fff}
 .pay-voucher-body p{margin:0;font-size:12.5px;color:var(--mu);line-height:1.48}
-.pay-voucher-foot{display:flex;align-items:center;justify-content:space-between;margin-top:8px;padding-top:10px;border-top:1px solid var(--bd);font-size:11.5px;font-weight:700;color:var(--rose)}
+.pay-voucher-foot{display:flex;align-items:center;justify-content:space-between;margin-top:8px;padding-top:10px;border-top:1px solid var(--bd);font-size:11.5px;font-weight:700;color:var(--rose-deep)}
 
-/* CHECKOUT CARD & DETAIL HERO */
+/* DETAIL HERO & CHECKOUT */
 .detail-hero{background:var(--card);border:1px solid var(--bd-strong);border-radius:20px;overflow:hidden;box-shadow:var(--sh)}
-.detail-hero.is-poster{display:grid;grid-template-columns:265px minmax(0,1fr)}
+.detail-hero.is-poster{display:grid;grid-template-columns:275px minmax(0,1fr)}
 .detail-poster-side img,.detail-banner img{width:100%;height:100%;object-fit:cover}
-.detail-banner{max-height:330px;overflow:hidden}
-.detail-body{padding:22px}
+.detail-banner{max-height:360px;overflow:hidden}
+.detail-body{padding:24px}
 .detail-title-row{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:10px}
-.detail-title-row h2{margin:0;font-size:21px;font-weight:800;color:var(--rose-deep)}
-.checkout-card{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:18px 20px;border-radius:16px;background:var(--bg);border:1px solid var(--bd-strong)}
+.detail-title-row h2{margin:0;font-size:22px;font-weight:800;color:#fff}
+.edition-pill{padding:4px 11px;border-radius:999px;background:var(--pill-bg);border:1px solid var(--bd);font-size:11px;font-weight:700;color:var(--amber)}
+.checkout-card{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:18px 20px;border-radius:16px;background:#0d0d11;border:1px solid var(--bd-strong)}
 .price-kicker{display:block;font-size:11px;font-weight:700;text-transform:uppercase;color:var(--mu)}
 .price-figure{display:flex;align-items:baseline;gap:3px;margin:2px 0}
 .price-curr{font-size:16px;font-weight:800;color:var(--rose)}
-.price-num{font-size:32px;font-weight:800}
+.price-num{font-size:32px;font-weight:800;color:#fff}
 .price-dec{font-size:13px;font-weight:700;color:var(--mu)}
 .price-note{font-size:11.5px;color:var(--mu)}
 .checkout-actions{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
 
-.web-showcase-box{margin-bottom:16px;border-radius:14px;overflow:hidden;border:1px solid var(--bd)}
-.web-showcase-video{width:100%;max-height:360px;background:#100c0c}
-.web-showcase-bar{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 14px;background:var(--pill-bg)}
-.web-showcase-url{display:flex;align-items:center;gap:7px;font-size:12px;font-weight:600;overflow:hidden;text-overflow:ellipsis}
-
-.db-samples-box{margin-bottom:16px;padding:14px;border-radius:14px;background:var(--bg);border:1px solid var(--bd)}
-.db-samples-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:10px}
-.db-sample-item{border-radius:10px;overflow:hidden;border:1px solid var(--bd);height:110px}
-.db-sample-item img{width:100%;height:100%;object-fit:cover}
-
-.med-survey-box{margin-bottom:16px;padding:16px;border-radius:16px;background:var(--bg);border:1px solid var(--bd-strong)}
-.med-survey-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:12px}
-.med-survey-head h4{margin:0;font-size:14px;font-weight:800}
-.hosp-pills{display:flex;gap:8px;flex-wrap:wrap;margin-top:6px}
-.hosp-opt{background:var(--card);color:var(--tx);border:1px solid var(--bd);font-size:12px;padding:7px 12px;box-shadow:none}
-.hosp-opt.act{background:var(--rose);color:#fff;border-color:var(--rose)}
-.med-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.med-field{display:flex;flex-direction:column;gap:4px}
-.med-field.full{grid-column:1/-1}
-.med-field label{font-size:11.5px;font-weight:700;color:var(--mu)}
-.med-field input,.med-field select,.med-field textarea{padding:9px 11px;border-radius:9px;border:1px solid var(--bd-strong);background:var(--card);color:var(--tx);font-size:13px}
-
-/* BOX Y RELACIONADOS */
-.box{background:var(--card);border:1px solid var(--bd);border-radius:16px;padding:16px;margin-bottom:14px}
-.row{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
-.av{width:34px;height:34px;border-radius:50%;background:linear-gradient(135deg,var(--rose-deep),var(--rose));color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:13px;flex-shrink:0;overflow:hidden}
-.av img{width:100%;height:100%;object-fit:cover}
+/* RELACIONADOS */
 .rel{display:flex;align-items:center;gap:11px;padding:9px;border-radius:12px;background:var(--card);border:1px solid var(--bd);margin-bottom:9px;cursor:pointer;transition:.16s}
 .rel:hover{border-color:var(--rose);transform:translateX(2px)}
-.rel-mini{width:60px;height:46px;border-radius:8px;overflow:hidden;background:#1c1515;color:#fff;display:flex;align-items:center;justify-content:center;font-size:10px;font-weight:800;flex-shrink:0}
-.rel-mini img,.rel-mini video{width:100%;height:100%;object-fit:cover}
-.rel h5{margin:0 0 3px;font-size:12.5px;font-weight:700;line-height:1.25}
+.rel-mini{width:60px;height:46px;border-radius:8px;overflow:hidden;background:#0a0a0d;flex-shrink:0}
+.rel-mini img{width:100%;height:100%;object-fit:cover}
+.rel h5{margin:0 0 3px;font-size:12.5px;font-weight:700;color:#fff;line-height:1.25}
 .rel p{margin:0;font-size:11px;color:var(--mu)}
 
-/* PLANES VIP & PROMOS */
-.plans-wrap{display:flex;flex-direction:column;gap:10px}
-.plans-hero-banner{background:radial-gradient(circle at 50% 0%,rgba(217,28,43,.11),transparent 70%),linear-gradient(180deg,#f9f8f8 0%,#ece7e7 100%);border:1px solid var(--bd-strong);border-radius:20px;padding:28px 24px;color:var(--tx);text-align:center;box-shadow:var(--sh);position:relative;overflow:hidden}
-.plans-hero-banner::before{content:"";position:absolute;top:0;left:10%;right:10%;height:2px;background:linear-gradient(90deg,transparent,var(--rose),var(--amber),var(--rose),transparent)}
-.plans-hero-banner h2{margin:10px 0 6px;font-family:'Cinzel',serif;font-size:25px;font-weight:800;color:var(--rose-deep)}
-.plans-hero-banner p{margin:0;font-size:13.5px;color:var(--mu)}
-html[data-theme="dark"] .plans-hero-banner{background:radial-gradient(circle at 50% 0%,rgba(255,46,63,.2),transparent 70%),linear-gradient(145deg,#211b1b,#120f0f);border-color:rgba(197,155,87,.3);color:#fff}
-html[data-theme="dark"] .plans-hero-banner h2{color:#fff}
-html[data-theme="dark"] .plans-hero-banner p{color:#c9bfbf}
-.plans-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(235px,1fr));gap:16px}
-.pl{position:relative;overflow:hidden;background:var(--card);border:1px solid var(--bd-strong);border-radius:18px;padding:20px 18px;display:flex;flex-direction:column;justify-content:space-between;gap:16px;box-shadow:var(--sh);transition:transform .2s ease,border-color .2s ease}
-.pl:hover{transform:translateY(-3px);border-color:var(--rose)}
-.pl.hot{border:2px solid var(--rose);box-shadow:0 16px 38px rgba(153,17,29,.16)}
-.pl-bg{position:absolute;inset:0;background-size:cover;background-position:center;opacity:.07;pointer-events:none}
-html[data-theme="dark"] .pl-bg{opacity:.12}
-.pl>div,.pl>button{position:relative;z-index:2}
-.pl-ribbon{display:inline-block;padding:4px 10px;border-radius:999px;background:var(--rose);color:#fff;font-size:10px;font-weight:800;letter-spacing:.6px;margin-bottom:10px}
-.pl-ribbon.vip-gold{background:linear-gradient(135deg,#9f7836,#c59b57)}
-.pl-ribbon.save{background:var(--grn)}
-.pl h3{margin:0 0 6px;font-size:17px;font-weight:800}
-.pl .pr{font-size:32px;font-weight:800;color:var(--tx);line-height:1.1}
-.pl .old-pr{font-size:12px;color:var(--mu);text-decoration:line-through;margin-top:2px}
-.pl small{display:block;font-size:12.5px;color:var(--mu);line-height:1.45;margin:8px 0 12px}
-.pl-perks{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:7px}
-.pl-perks li{display:flex;align-items:flex-start;gap:7px;font-size:12px;color:var(--tx-soft);line-height:1.35}
-.pl-perks li .ico{width:14px;height:14px;color:var(--grn);margin-top:2px}
+/* PIE DE PÁGINA */
+.site-foot{text-align:center;padding:24px 16px 36px;color:var(--mu);font-size:12px;border-top:1px solid var(--bd);margin-top:34px}
+.site-foot a{color:var(--tg);font-weight:700}
 
 /* MODALES */
-.md{position:fixed;inset:0;z-index:9000;background:rgba(16,12,12,.78);display:none;align-items:center;justify-content:center;padding:18px}
+.md{position:fixed;inset:0;z-index:9000;background:rgba(4,4,6,.84);display:none;align-items:center;justify-content:center;padding:18px;backdrop-filter:blur(5px)}
 .md.on{display:flex}
 .md>div{width:100%;max-width:410px;background:var(--card);border:1px solid var(--bd-strong);border-radius:20px;padding:24px;box-shadow:var(--sh-lg);max-height:92vh;overflow-y:auto}
 
 /* BÚSQUEDA MÓVIL Y NAVEGACIÓN INFERIOR */
-.mob-search-bar{display:none;padding:8px 12px;background:var(--bg2);border-bottom:1px solid var(--bd)}
-.mob-nav{display:none;position:fixed;bottom:0;left:0;right:0;z-index:850;background:var(--hd-bg);border-top:1px solid var(--bd);padding:6px 6px calc(6px + env(safe-area-inset-bottom));justify-content:space-around}
-.mob-nav button{background:transparent;color:var(--mu);flex-direction:column;gap:3px;padding:5px 6px;font-size:10px;box-shadow:none}
+.mob-search-bar{display:none;padding:8px 12px;background:var(--hd-bg)}
+.mob-nav{display:none;position:fixed;bottom:0;left:0;right:0;z-index:850;background:rgba(8,8,10,.96);border-top:1px solid var(--bd);padding:6px 6px calc(6px + env(safe-area-inset-bottom));justify-content:space-around;backdrop-filter:blur(10px)}
+.mob-nav button{background:transparent;color:var(--mu);flex-direction:column;gap:3px;padding:5px 10px;font-size:10px;box-shadow:none}
 .mob-nav button.act{color:var(--rose-deep)}
 
 @media(max-width:1060px){
-  .sec,.detail-hero.is-poster,.detalle-hero-card{grid-template-columns:1fr}
+  .sec,.detail-hero.is-poster{grid-template-columns:1fr}
 }
 @media(max-width:900px){
-  :root{--hd-h:146px}
-  .sidebar{top:var(--hd-h);transform:translateX(-105%);width:272px!important}
-  body.sb-open .sidebar{transform:translateX(0)}
-  main{margin-left:0!important;width:100%!important;padding:14px 12px 92px}
+  :root{--hd-h:142px}
+  main{padding:14px 12px 92px}
   .mob-search-bar{display:block}
   .mob-nav{display:flex}
-  .hd-top-strip{padding:0 10px;height:34px}
-  .hd-strip-tab{padding:0 9px;font-size:10px}
-  .hd-main-bar{padding:0 12px;height:60px;grid-template-columns:auto 1fr auto;gap:8px}
-  .brand-logo-img{width:30px;height:30px}
-  .brand-wordmark{gap:5px}
-  .brand-name{font-size:26px;padding:4px 6px 6px;margin:-3px -4px}
-  .brand-divider{height:15px}
-  .brand-inc{font-size:9.5px;letter-spacing:1.8px}
+  .hd-top-strip{padding:0 12px;height:34px}
+  .hd-strip-tab{padding:0 10px;font-size:10px}
+  .hd-main-bar{padding:0 12px;height:58px;grid-template-columns:1fr auto 1fr;gap:8px}
+  .brand-wordmark{gap:7px}
+  .brand-name{font-size:32px}
+  .brand-inc{font-size:10.5px;letter-spacing:3px}
   .search-wrap.desk-only{display:none}
   .hide-mob{display:none!important}
   input,select,textarea{font-size:16px!important}
@@ -398,7 +282,6 @@ html[data-theme="dark"] .pl-bg{opacity:.12}
   .cf-card{width:262px}.cf-card.is-poster-cf{width:222px}
   .cf-card.pos-left{transform:translate3d(-140px,0,-120px) rotateY(14deg) scale(.85)}
   .cf-card.pos-right{transform:translate3d(140px,0,-120px) rotateY(-14deg) scale(.85)}
-  .med-grid{grid-template-columns:1fr}
   .refs-hero-luxury{padding:20px 18px}
   .refs-hero-luxury h2{font-size:21px}
   .ref-carousel-box{padding:15px}
@@ -426,54 +309,41 @@ html[data-theme="dark"] .pl-bg{opacity:.12}
 
 <div class="toast-box" id="toasts"></div>
 
-<!-- HEADER BOUTIQUE EDITORIAL -->
+<!-- HEADER LIMPIO (SIN RAYITAS, SIN SIDEBAR, SIN LOGO EN EL TEXTO) -->
 <header>
   <div class="hd-top-strip">
     <div class="hd-strip-tabs">
       <span class="hd-strip-tab act" id="tab-cat" onclick="setCat('Todos');go('home')">Catálogo</span>
-      <span class="hd-strip-tab" id="tab-vip" onclick="go('plans')">Planes</span>
       <span class="hd-strip-tab" id="tab-refs" onclick="go('refs')">Referencias</span>
     </div>
     <div class="hd-strip-utils">
       <span class="xmas-subtle-tag hide-mob">✦ Edición Invierno</span>
-      <button type="button" class="hd-util-ico" onclick="go('plans')" title="Planes VIP">
-        <span class="ico" style="width:15px;height:15px"><svg viewBox="0 0 24 24"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg></span>
-      </button>
-      <button type="button" class="hd-util-ico" id="topThemeBtn" onclick="th()" title="Cambiar tema">
-        <span class="ico" style="width:15px;height:15px"><svg viewBox="0 0 24 24"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></span>
-      </button>
     </div>
   </div>
 
   <div class="hd-main-bar">
     <div class="hd-left">
-      <button class="icon-btn" onclick="toggleSb()" title="Menú lateral">
-        <span class="ico"><svg viewBox="0 0 24 24"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg></span>
-      </button>
       <div class="search-wrap desk-only" id="deskSearchWrap">
         <div class="search-editorial">
           <span class="ico" style="width:15px;height:15px;color:var(--mu)"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></span>
-          <input id="q" type="search" name="catalog_search_desk" autocomplete="new-password" readonly onfocus="this.removeAttribute('readonly');handleLiveSearch(this.value)" placeholder="Buscar métodos, clases, DB..." oninput="handleLiveSearch(this.value)">
+          <input id="q" type="search" name="catalog_search_desk" autocomplete="new-password" readonly onfocus="this.removeAttribute('readonly');handleLiveSearch(this.value)" placeholder="Buscar en el catálogo..." oninput="handleLiveSearch(this.value)">
           <button type="button" class="search-clear-btn" id="qClear" onclick="clearLiveSearch()">✕</button>
         </div>
         <div class="live-search-drop" id="liveSearchDrop"></div>
       </div>
     </div>
 
-    <!-- LOGO Y NOMBRE DE MARCA: MERKADITO KARMA -->
+    <!-- FIRMA TIPOGRÁFICA DE LUJO: MERKADITO KARMA -->
     <div class="hd-center-brand" onclick="setCat('Todos');go('home')">
-      <img class="brand-logo-img" src="karmaaa.jpg" alt="Merkadito Karma">
-      <span class="brand-signature">
-        <span class="brand-wordmark">
-          <span class="brand-name">Merkadito</span>
-          <span class="brand-divider"></span>
-          <span class="brand-inc">KARMA</span>
-        </span>
+      <span class="brand-wordmark">
+        <span class="brand-name">Merkadito</span>
+        <span class="brand-inc">KARMA</span>
       </span>
     </div>
 
     <div class="hd-right">
-      <a class="btn-link btn-tg-solid btn-cta-contrast hide-mob" href="https://t.me/KarmaDoxeo" target="_blank" rel="noopener">
+      <a class="btn-tg-pill hide-mob" href="https://t.me/KarmaDoxeo" target="_blank" rel="noopener">
+        <span class="tg-dot"></span>
         <span class="ico" style="width:15px;height:15px"><svg viewBox="0 0 24 24"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg></span>
         @KarmaDoxeo
       </a>
@@ -493,46 +363,13 @@ html[data-theme="dark"] .pl-bg{opacity:.12}
   </div>
 </header>
 
-<div class="layout">
-  <aside class="sidebar" id="sidebar">
-    <div class="sb-item" id="nav-plans" onclick="go('plans')" title="Planes">
-      <span class="sb-ico"><svg viewBox="0 0 24 24"><path d="M2 18h20M4 15l2-9 6 4 6-4 2 9H4z"/></svg></span>
-      <span class="sb-txt">Planes</span>
-    </div>
-    <div class="sb-item" id="nav-refs" onclick="go('refs')" title="Referencias">
-      <span class="sb-ico"><svg viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg></span>
-      <span class="sb-txt">Referencias</span>
-    </div>
-
-    <hr class="sb-hr">
-
-    <div class="sb-panel">
-      <div class="sb-panel-head">
-        <span class="sb-panel-title">
-          <span class="ico tg-c"><svg viewBox="0 0 24 24"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg></span>
-          Soporte Oficial
-        </span>
-      </div>
-      <p>Atención directa, consultas y compras únicamente por Telegram oficial.</p>
-      <div class="sb-links-list">
-        <a class="sb-action-row" href="https://t.me/KarmaDoxeo" target="_blank" rel="noopener">
-          <span class="sb-action-left">
-            <span class="ico tg-c"><svg viewBox="0 0 24 24"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg></span>
-            @KarmaDoxeo
-          </span>
-          <span class="sb-action-arr">→</span>
-        </a>
-      </div>
-    </div>
-
-    <div class="sb-foot">
-      © 2026 <b>Merkadito Karma</b><br>
-      Telegram Oficial: <a href="https://t.me/KarmaDoxeo" target="_blank" rel="noopener" style="color:var(--tg);font-weight:700">@KarmaDoxeo</a>
-    </div>
-  </aside>
-
-  <main><div class="main-inner" id="m"></div></main>
-</div>
+<main>
+  <div class="main-inner" id="m"></div>
+  <footer class="site-foot">
+    © 2026 <b>Merkadito Karma</b> · Atención directa en Telegram:
+    <a href="https://t.me/KarmaDoxeo" target="_blank" rel="noopener">@KarmaDoxeo</a>
+  </footer>
+</main>
 
 <!-- NAVEGACIÓN INFERIOR MÓVIL -->
 <nav class="mob-nav">
@@ -544,9 +381,9 @@ html[data-theme="dark"] .pl-bg{opacity:.12}
     <span class="ico"><svg viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg></span>
     Referencias
   </button>
-  <button id="mb-plans" onclick="go('plans')">
-    <span class="ico"><svg viewBox="0 0 24 24"><path d="M2 18h20M4 15l2-9 6 4 6-4 2 9H4z"/></svg></span>
-    Planes
+  <button onclick="window.open('https://t.me/KarmaDoxeo','_blank','noopener')">
+    <span class="ico tg-c"><svg viewBox="0 0 24 24"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg></span>
+    Telegram
   </button>
 </nav>
 
@@ -610,15 +447,6 @@ document.addEventListener('keydown',e=>{
   }
 },true);
 
-(function(){
-  const savedTheme=localStorage.getItem('karma_theme');
-  if(savedTheme==='dark'||savedTheme==='light')document.documentElement.dataset.theme=savedTheme;
-  else{
-    document.documentElement.dataset.theme='light';
-    localStorage.setItem('karma_theme','light');
-  }
-})();
-
 const TG_USER='KarmaDoxeo';
 const TG_URL='https://t.me/KarmaDoxeo';
 
@@ -628,17 +456,7 @@ const SVG={
   chevR:`<svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg>`,
   check:`<svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>`,
   award:`<svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="7"/><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"/></svg>`,
-  sun:`<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>`,
-  moon:`<svg viewBox="0 0 24 24"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>`,
-  code:`<svg viewBox="0 0 24 24"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>`,
-  medDoc:`<svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="12" y1="12" x2="12" y2="18"/><line x1="9" y1="15" x2="15" y2="15"/></svg>`,
-  rx:`<svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M8 10h8"/><path d="M8 14h5"/><path d="M16 13v4"/><path d="M14 15h4"/></svg>`,
-  grad:`<svg viewBox="0 0 24 24"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>`,
-  globe:`<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>`,
-  send:`<svg viewBox="0 0 24 24"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>`,
-  ext:`<svg viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>`,
-  volOn:`<svg viewBox="0 0 24 24"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14M15.54 8.46a5 5 0 0 1 0 7.07"/></svg>`,
-  volOff:`<svg viewBox="0 0 24 24"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><line x1="23" y1="9" x2="17" y2="15"/><line x1="17" y1="9" x2="23" y2="15"/></svg>`
+  send:`<svg viewBox="0 0 24 24"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>`
 };
 
 const $=id=>document.getElementById(id);
@@ -654,22 +472,6 @@ function toast(msg){
   b.appendChild(t);
   setTimeout(()=>t.remove(),3200);
 }
-
-const CARD_BG_POOL=[
-  '86867575.jpg','866755.jpg','67556464.jpg','6755656.jpg',
-  'detalles1.jpg','detalles2.jpg','base de datos.jpg','bots.jpg',
-  'r1.jpg','putita.jpg','34353535.jpg','1121.jpg','fondototal.jpg'
-];
-
-const DB_ART_POOL=[
-  'base de datos.jpg','bots.jpg','r1.jpg','86867575.jpg',
-  '67556464.jpg','34353535.jpg','866755.jpg','1121.jpg','putita.jpg'
-];
-
-const DB_SAMPLE_IMGS=[
-  'imagen_2026-12-13_205215844.png',
-  'imagen_2026-12-13_205230826.png'
-];
 
 const PAYMENT_VOUCHERS=[
   {
@@ -690,65 +492,18 @@ const PAYMENT_VOUCHERS=[
   }
 ];
 
-const PLANS=[
-  {id:'s',n:'Semanal',d:7,p:49,img:'86867575.jpg',badge:'ACCESO RÁPIDO',desc:'7 días de acceso total a métodos, clases, scripts (S/ 45) y herramientas',perks:['Todos los métodos, clases y guías VIP','Acceso a Scripts y Bases de Datos','Soporte directo en Telegram @KarmaDoxeo']},
-  {id:'m',n:'Mensual',d:30,p:99,img:'866755.jpg',badge:'MÁS ELEGIDO',hot:true,desc:'30 días de acceso ilimitado a todo el catálogo VIP',perks:['Todos los métodos y clases completos','Bases de Datos (valor S/ 90 c/u) incluidas','Soporte directo 24/7 en @KarmaDoxeo']},
-  {id:'t',n:'Trimestral',d:90,p:179,img:'r1.jpg',badge:'AHORRA S/ 118',desc:'90 días de acceso VIP completo con prioridad en nuevos lanzamientos',perks:['3 meses de catálogo total sin límites','Todos los Scripts y Bases de Datos incluidos','Actualizaciones prioritarias']},
-  {id:'v',n:'Permanente',d:0,p:269,img:'67556464.jpg',badge:'ACCESO DE POR VIDA',desc:'Pago único · Acceso ilimitado para siempre a toda la plataforma',perks:['Catálogo completo sin vencimiento','Actualizaciones y nuevos drops gratis','Acceso vitalicio a todas las divisiones']}
-];
-
-const PROMOS=[
-  {id:'p3',n:'Pack Inicio · 3 Métodos',p:35,old:45,img:'6755656.jpg',tag:'AHORRA S/ 10',desc:'Elige cualquier combinación de 3 métodos o guías de S/ 15 del catálogo.',perks:['3 métodos a tu libre elección','Entrega inmediata por Telegram','Guías paso a paso incluidas']},
-  {id:'p7',n:'Pack Pro · 7 Métodos',p:75,old:105,img:'1121.jpg',tag:'OFERTA PRINCIPAL',hot:true,desc:'Llévate 7 métodos completos a tu elección con descuento directo.',perks:['7 métodos o guías a elección','Ahorro de S/ 30 frente al individual','Incluye métodos de Streaming y Bancas']},
-  {id:'p_clases',n:'Pack Academia · 2 Clases VIP',p:79,old:100,img:'86867575.jpg',tag:'AHORRA S/ 21',desc:'Combina 2 clases completas a elección (Carding, Hacking Ético, Bineo, Programación o Linux).',perks:['2 cursos prácticos completos a elección','Material actualizado y herramientas','Asesoría directa en @KarmaDoxeo']},
-  {id:'p_dev',n:'Combo Dev · 2 Scripts + 1 Clase',p:109,old:135,img:'34353535.jpg',tag:'AHORRA S/ 26',desc:'Llévate los 2 Scripts (valor S/ 45 c/u) + 1 Clase práctica completa a elección.',perks:['2 Scripts completos (S/ 45 c/u)','1 Clase práctica completa a elección','Guía de despliegue y soporte incluido']},
-  {id:'p_db',n:'Pack Data · 2 Bases de Datos',p:149,old:180,img:'base de datos.jpg',tag:'AHORRA S/ 31',desc:'Elige 2 Bases de Datos completas (precio regular S/ 90 cada una) con descuento especial.',perks:['2 Bases de Datos a libre elección','Formatos CSV, SQL y XLSX limpios','Muestras verificadas antes de entrega']}
-];
-
+/* SOLO LOS 5 PRODUCTOS CON TUS IMÁGENES EN EL REPOSITORIO */
 let books=[
   {id:0,t:"MÉTODO LÍNEA E IMEI",c:"Método",o:"Merkadito Karma",price:15,poster:false,img:"linea yimei.png",d:"Aprende paso a paso sobre este método renovado en el mercado peruano."},
   {id:1,t:"MÉTODO TUMBAR BANCAS",c:"Método",o:"Merkadito Karma",price:15,poster:false,img:"TUMBARBANCAS.png",d:"Domina la estructura, herramientas y funcionamiento de este método actualizado en el mercado peruano."},
   {id:2,t:"YAPE DOMINIO",c:"Método",o:"Merkadito Karma",price:15,poster:false,img:"yape dominio.png",d:"Domina el funcionamiento, configuración y gestión avanzada de dominios aplicados a Yape en Perú."},
-  {id:7,t:"MÉTODO DISNEY MEJORADO",c:"Streaming",o:"Merkadito Karma",price:15,poster:true,img:"Metodo disney mejorado.png",d:"Versión optimizada y renovada con mayor estabilidad, pasos actualizados y soporte multiplataforma para Disney+."},
-  {id:5,t:"CSS Y BINS",c:"Método",o:"Merkadito Karma",price:15,poster:true,img:"CSSS Y BINS.png",d:"Guía estructurada sobre validación de BINs, pasarelas de pago y arquitectura CSS aplicada a tiendas digitales."},
   {id:3,t:"BANEO WHATSAPP",c:"Método",o:"Merkadito Karma",price:15,poster:true,img:"baneo wasp.png",d:"Conoce las técnicas, reportes y mecanismos de bloqueo y protección de cuentas en WhatsApp paso a paso."},
-  {id:4,t:"BANEO TELEGRAM",c:"Método",o:"Merkadito Karma",price:15,poster:true,img:"baneo tleegram.png",d:"Aprende los protocolos de moderación, reportes avanzados y blindaje de cuentas y canales en Telegram."},
-  {id:6,t:"MÉTODO DISNEY",c:"Streaming",o:"Merkadito Karma",price:15,poster:true,img:"metododisnet.png",d:"Guía paso a paso para obtener, configurar y gestionar cuentas de Disney+ de manera estable y segura."},
-  {id:20,t:"CÓMO USAR BIN",c:"Clases",spec:"Clase Práctica · Paso a Paso",o:"Merkadito Karma",price:35,poster:false,img:"86867575.jpg",d:"Aprende desde cero la estructura de los BINs, lectura de bancos emisores, filtros, pruebas de pasarela y buenas prácticas."},
-  {id:21,t:"CARDING",c:"Clases",spec:"Módulo Completo · En Vivo",o:"Merkadito Karma",price:50,poster:false,img:"866755.jpg",d:"Capacitación completa sobre configuración de entornos, proxies residenciales, huellas digitales y procesos de validación."},
-  {id:22,t:"HACKING ÉTICO",c:"Clases",spec:"Ciberseguridad · Auditoría",o:"Merkadito Karma",price:55,poster:false,img:"67556464.jpg",d:"Domina los fundamentos de pentesting, análisis de vulnerabilidades web, escaneo de redes y seguridad ofensiva."},
-  {id:23,t:"PROGRAMACIÓN",c:"Clases",spec:"Python · JS · Web Fullstack",o:"Merkadito Karma",price:45,poster:false,img:"34353535.jpg",d:"Aprende a programar desde cero en Python, JavaScript, HTML y CSS para crear tus propios scripts y tiendas web."},
-  {id:24,t:"LINUX",c:"Clases",spec:"Terminal · Servidores VPS",o:"Merkadito Karma",price:35,poster:false,img:"r1.jpg",d:"Domina la terminal de Linux, administración de servidores VPS, permisos, redes, bash scripting y despliegue 24/7."},
-  {id:25,t:"FACEBOOK HACKING",c:"Clases",spec:"Seguridad & Recuperación",o:"Merkadito Karma",price:45,poster:false,img:"putita.jpg",d:"Aprende sobre vectores de seguridad en cuentas de Facebook, auditoría de accesos, protección 2FA y recuperación avanzada."},
-  {id:26,t:"CURSO DE BINEO",c:"Clases",spec:"Especialización · VIP",o:"Merkadito Karma",price:50,poster:false,img:"6755656.jpg",d:"Curso intensivo enfocado en generación, extrapolación, testeo limpio y aprovechamiento de BINs activos en plataformas digitales."},
-  {id:50,t:"DETALLE WEB INTERACTIVO · DEDICATORIA CON AUDIO",c:"Detalles",spec:"Detalle Web + Audio · S/ 10",o:"Merkadito Karma",price:10,poster:false,img:"",video:"20261214-0150-23.1342858.mp4",demoUrl:"https://alikhamenei3121.github.io/1232/",d:"Regalo digital interactivo personalizado con música/audio incluido, animaciones y dedicatoria única lista para compartir por enlace."},
-  {id:101,t:"BASE DE DATOS DEL MINSA",c:"Base de datos",spec:"SQL / CSV · Muestra Real",o:"Merkadito Karma",price:90,poster:false,img:"imagen_2026-12-13_205215844.png",d:"Registros estructurados del sector salud y padrones actualizados listos para consulta y filtrado rápido."},
-  {id:107,t:"BASE DE DATOS ESSALUD",c:"Base de datos",spec:"CSV / SQL · Muestra Real",o:"Merkadito Karma",price:90,poster:false,img:"imagen_2026-12-13_205230826.png",d:"Base de datos estructurada de asegurados, centros asistenciales y registros depurados de EsSalud."},
-  {id:108,t:"BASE DE DATOS CAJA HUANCAYO",c:"Base de datos",spec:"CSV / XLSX · Muestra Real",o:"Merkadito Karma",price:90,poster:false,img:"imagen_2026-12-13_205215844.png",d:"Registros estructurados y directorio segmentado correspondiente a Caja Huancayo con campos limpios."},
-  {id:102,t:"BASE DE DATOS COLOMBIA",c:"Base de datos",spec:"XLSX / CSV · Muestra Real",o:"Merkadito Karma",price:90,poster:false,img:"imagen_2026-12-13_205230826.png",d:"Base de datos segmentada con registros verificados de Colombia organizados por departamento y ciudad."},
-  {id:103,t:"BASE DE DATOS UNIVERSIDAD SAN MARCOS",c:"Base de datos",spec:"CSV / XLSX · UNMSM",o:"Merkadito Karma",price:90,poster:false,img:"imagen_2026-12-13_205215844.png",d:"Registros académicos y directorio estructurado correspondiente a la Universidad Nacional Mayor de San Marcos."},
-  {id:104,t:"BASE DE DATOS HUANCAYO",c:"Base de datos",spec:"CSV / SQL · Regional",o:"Merkadito Karma",price:90,poster:false,img:"imagen_2026-12-13_205230826.png",d:"Compilación de registros locales y comerciales de Huancayo con campos limpios y organizados."},
-  {id:105,t:"BASE DE DATOS UPC",c:"Base de datos",spec:"CSV / XLSX · Universitario",o:"Merkadito Karma",price:90,poster:false,img:"imagen_2026-12-13_205215844.png",d:"Base de datos estructurada correspondiente a la Universidad Peruana de Ciencias Aplicadas con campos ordenados."},
-  {id:106,t:"BASE DE DATOS UNIVERSIDAD SAN MARTÍN",c:"Base de datos",spec:"CSV / XLSX · USMP",o:"Merkadito Karma",price:90,poster:false,img:"imagen_2026-12-13_205230826.png",d:"Registros estructurados de la Universidad de San Martín de Porres listos para consulta rápida."},
-  {id:109,t:"BASE DE DATOS SISTEMA INTEGRAL EGRESADOS",c:"Base de datos",spec:"CSV · Padrón Egresados",o:"Merkadito Karma",price:90,poster:false,img:"imagen_2026-12-13_205215844.png",d:"Archivo Sistema Integral Egresados con registros académicos y datos de contacto organizados en columnas limpias."},
-  {id:110,t:"BASE DE DATOS SISTEMA INTEGRAL",c:"Base de datos",spec:"CSV · Registro General",o:"Merkadito Karma",price:90,poster:false,img:"imagen_2026-12-13_205230826.png",d:"Archivo Sistema Integral.csv con base general estructurada, índices ordenados y formato compatible con Excel/SQL."},
-  {id:111,t:"BASE DE DATOS ITAIPU PRAIA",c:"Base de datos",spec:"CSV · Internacional",o:"Merkadito Karma",price:90,poster:false,img:"imagen_2026-12-13_205215844.png",d:"Archivo Itaipu Praia.csv con registros depurados listos para análisis, búsqueda y exportación directa."},
-  {id:112,t:"BASE DE DATOS SAN LUIS POTOSÍ DECLARACIONES",c:"Base de datos",spec:"CSV / SQL · México",o:"Merkadito Karma",price:90,poster:false,img:"imagen_2026-12-13_205230826.png",d:"Registro SanLuisPotosi_Declaraciones con información estructurada y lista para consultas rápidas."},
-  {id:113,t:"BASE DE DATOS MÉXICO LOCATEFAMILY",c:"Base de datos",spec:"CSV · Directorio Nacional",o:"Merkadito Karma",price:90,poster:false,img:"imagen_2026-12-13_205215844.png",d:"Compilación Mexico locatefamily con directorio amplio organizado por nombres, ubicación y registros asociados."},
-  {id:201,t:"SCRIPT VERIFICACIÓN DE CSS Y BIN",c:"Scripts",spec:"Python / JS · S/ 45",o:"Merkadito Karma",price:45,poster:false,img:"putita.jpg",d:"Script de verificación automatizada para validación de estructuras CSS, pasarelas y BINs con respuesta rápida y logs limpios."},
-  {id:202,t:"SCRIPT FORMULARIO DE GOOGLE FORMS",c:"Scripts",spec:"Google Apps Script · S/ 45",o:"Merkadito Karma",price:45,poster:false,img:"34353535.jpg",d:"Script automatizado para envío masivo, autocompletado inteligente y gestión avanzada de respuestas en Google Forms."},
-  {id:401,t:"DESCANSO MÉDICO · ESSALUD / MINSA (1 A 3 DÍAS)",c:"Descansos médicos",spec:"EsSalud · MINSA · S/ 10",o:"Merkadito Karma",price:10,poster:false,img:"fondototal.jpg",d:"Emisión y formato de descanso médico institucional con sello, código CIE-10, firma médica y datos personalizados."},
-  {id:402,t:"CERTIFICADO DE INCAPACIDAD TEMPORAL · CITT",c:"Descansos médicos",spec:"EsSalud · MINSA · S/ 10",o:"Merkadito Karma",price:10,poster:false,img:"86867575.jpg",d:"Constancia de atención y descanso con campos personalizados para trámites laborales o académicos."},
-  {id:403,t:"DESCANSO MÉDICO · CLÍNICA PRIVADA / INTERNACIONAL",c:"Descansos médicos",spec:"Clínica Privada · S/ 10",o:"Merkadito Karma",price:10,poster:false,img:"67556464.jpg",d:"Documento formal de clínica privada con membrete, firma colegiada, código CIE-10 y reposo domiciliario."},
-  {id:501,t:"RECETA MÉDICA ESTÁNDAR · ESSALUD / MINSA",c:"Recetas médicas",spec:"EsSalud · MINSA · S/ 10",o:"Merkadito Karma",price:10,poster:false,img:"866755.jpg",d:"Prescripción médica con encabezado institucional, sello, CMP, posología y firma profesional personalizada."},
-  {id:502,t:"RECETA MÉDICA + INDICACIONES · HOSPITAL",c:"Recetas médicas",spec:"EsSalud · MINSA · S/ 10",o:"Merkadito Karma",price:10,poster:false,img:"6755656.jpg",d:"Recetario médico completo con hoja de indicaciones, diagnóstico CIE-10 y registro colegiado."},
-  {id:503,t:"RECETA MÉDICA · CLÍNICA PRIVADA / INTERNACIONAL",c:"Recetas médicas",spec:"Clínica Privada · S/ 10",o:"Merkadito Karma",price:10,poster:false,img:"r1.jpg",d:"Receta médica de clínica privada con orden de medicamentos, indicaciones detalladas y sello médico."}
+  {id:4,t:"BANEO TELEGRAM",c:"Método",o:"Merkadito Karma",price:15,poster:true,img:"baneo tleegram.png",d:"Aprende los protocolos de moderación, reportes avanzados y blindaje de cuentas y canales en Telegram."}
 ];
 
 let view='home',curB=null,cat='Todos';
 let cfTimers={},cfState={};
 let orderCodes={};
-let medForm={hospital:'EsSalud',dni:'',dias:'2 días',fechas:'',motivo:''};
 
 function scrollRefTrack(trackId,dir){
   const tr=$(trackId);
@@ -794,25 +549,22 @@ function handleLiveSearch(val,isMob=false){
     return;
   }
 
-  const matches=books.filter(b=>(b.t+' '+b.c+' '+b.d+' '+(b.spec||'')).toLowerCase().includes(term));
+  const matches=books.filter(b=>(b.t+' '+b.c+' '+b.d).toLowerCase().includes(term));
   drop.innerHTML=`
     <div class="ls-head">
       <span>Resultados en vivo</span>
       <span>${matches.length} ${matches.length===1?'coincidencia':'coincidencias'}</span>
     </div>
-    ${matches.length?matches.slice(0,7).map(b=>{
-      const thumb=b.img
-        ?`<img src="${encodeURI(b.img)}" alt="${esc(b.t)}" loading="lazy">`
-        :`<span class="ico">${b.video?SVG.globe:SVG.code}</span>`;
-      return `<div class="ls-item" onclick="selectLiveSearchItem(${b.id})">
-        <div class="ls-thumb">${thumb}</div>
+    ${matches.length?matches.map(b=>`
+      <div class="ls-item" onclick="selectLiveSearchItem(${b.id})">
+        <div class="ls-thumb"><img src="${encodeURI(b.img)}" alt="${esc(b.t)}" loading="lazy"></div>
         <div class="ls-meta">
           <div class="ls-title">${esc(b.t)}</div>
           <div class="ls-cat">${esc(b.c)}</div>
         </div>
         <span class="ls-price">S/ ${b.price}</span>
-      </div>`;
-    }).join(''):`<div class="ls-empty">Sin resultados para "<b>${esc(clean)}</b>"</div>`}
+      </div>
+    `).join(''):`<div class="ls-empty">Sin resultados para "<b>${esc(clean)}</b>"</div>`}
   `;
   drop.classList.add('on');
   if(view==='home')render();
@@ -830,46 +582,16 @@ function openSampleModal(src,cap){
   op('mdSample');
 }
 
-function toggleHeroVideoAudio(ev){
-  ev.stopPropagation();
-  const vid=$('detalleHeroVid'),btn=$('detalleAudioBtn');
-  if(!vid||!btn)return;
-  if(vid.paused){vid.play().catch(()=>{})}
-  vid.muted=!vid.muted;
-  if(!vid.muted){
-    vid.volume=1;
-    btn.innerHTML=`<span class="ico" style="width:14px;height:14px">${SVG.volOn}</span> Audio Activo`;
-  }else{
-    btn.innerHTML=`<span class="ico" style="width:14px;height:14px">${SVG.volOff}</span> Activar Audio`;
-  }
-}
-
-function toggleSb(){
-  if(window.innerWidth<=900)document.body.classList.toggle('sb-open');
-  else document.body.classList.toggle('sb-collapsed');
-}
-
 const go=(v,id)=>{
   closeLiveDropdowns();
-  view=v;curB=id;document.body.classList.remove('sb-open');
+  view=v;curB=id;
   render();scrollTo(0,0);
 };
 
-function th(){
-  const d=document.documentElement;
-  const next=d.dataset.theme==='light'?'dark':'light';
-  d.dataset.theme=next;localStorage.setItem('karma_theme',next);head();
-}
-
 function head(){
-  document.querySelectorAll('.sb-item, .mob-nav button, .hd-strip-tab').forEach(el=>el.classList.remove('act'));
+  document.querySelectorAll('.mob-nav button, .hd-strip-tab').forEach(el=>el.classList.remove('act'));
   if(view==='home'){$('mb-home')?.classList.add('act');$('tab-cat')?.classList.add('act')}
-  if(view==='refs'){$('nav-refs')?.classList.add('act');$('mb-refs')?.classList.add('act');$('tab-refs')?.classList.add('act')}
-  if(view==='plans'){$('nav-plans')?.classList.add('act');$('mb-plans')?.classList.add('act');$('tab-vip')?.classList.add('act')}
-
-  const isLight=document.documentElement.dataset.theme==='light';
-  const topThemeBtn=$('topThemeBtn');
-  if(topThemeBtn)topThemeBtn.innerHTML=`<span class="ico" style="width:15px;height:15px">${isLight?SVG.moon:SVG.sun}</span>`;
+  if(view==='refs'){$('mb-refs')?.classList.add('act');$('tab-refs')?.classList.add('act')}
 }
 
 function clearAllCoverflows(){
@@ -953,7 +675,7 @@ const cfWideCard=(stageId,b,idx,total)=>{
     <div class="cf-media">
       <span class="card-cat-pill">${esc(b.c)}</span>
       <span class="cf-price-badge">S/ ${b.price}</span>
-      <img src="${esc(b.img)}" alt="${esc(b.t)}" loading="${isFirst?'eager':'lazy'}" ${isFirst?'fetchpriority="high"':''} decoding="async">
+      <img src="${encodeURI(b.img)}" alt="${esc(b.t)}" loading="${isFirst?'eager':'lazy'}" ${isFirst?'fetchpriority="high"':''} decoding="async">
     </div>
     <div class="card-body">
       <h4 class="card-title">${esc(b.t)}</h4>
@@ -971,7 +693,7 @@ const cfPosterCard=(stageId,b,idx,total)=>{
     <div class="cf-media">
       <span class="card-cat-pill">${esc(b.c)}</span>
       <span class="cf-price-badge">S/ ${b.price}</span>
-      <img src="${esc(b.img)}" alt="${esc(b.t)}" loading="lazy" decoding="async">
+      <img src="${encodeURI(b.img)}" alt="${esc(b.t)}" loading="lazy" decoding="async">
     </div>
     <div class="card-body">
       <h4 class="card-title">${esc(b.t)}</h4>
@@ -979,49 +701,6 @@ const cfPosterCard=(stageId,b,idx,total)=>{
       <div class="card-footer">
         <span class="card-status-txt">Edición Digital</span>
         <span class="card-cta-txt">Adquirir →</span>
-      </div>
-    </div>
-  </div>`;
-};
-
-const cfRichCard=(stageId,b,idx,total,iconSvg,variant='')=>{
-  const bgImg=b.img||CARD_BG_POOL[(b.id+idx)%CARD_BG_POOL.length];
-  return `<div class="cf-card ${getCoverflowClass(idx,0,total)}" onclick="handleCfClick('${stageId}',${idx},${b.id})">
-    <div class="cf-rich-media">
-      <span class="card-cat-pill">${esc(b.c)}</span>
-      <span class="cf-price-badge">S/ ${b.price}</span>
-      <img class="cf-rich-bg" src="${encodeURI(bgImg)}" alt="${esc(b.t)}" loading="lazy" decoding="async">
-      <div class="cf-rich-overlay"></div>
-      <div class="cf-rich-icon ${variant}"><span class="ico">${iconSvg}</span></div>
-      <span class="cf-rich-spec">${esc(b.spec||b.c)}</span>
-    </div>
-    <div class="card-body">
-      <h4 class="card-title">${esc(b.t)}</h4>
-      <p class="card-desc">${esc(b.d)}</p>
-      <div class="card-footer">
-        <span class="card-status-txt">Acceso Disponible</span>
-        <span class="card-cta-txt">Ver más →</span>
-      </div>
-    </div>
-  </div>`;
-};
-
-const cfDbCard=(stageId,b,idx,total)=>{
-  const artImg=DB_ART_POOL[idx%DB_ART_POOL.length];
-  const sampleImg=DB_SAMPLE_IMGS[idx%DB_SAMPLE_IMGS.length];
-  return `<div class="cf-card ${getCoverflowClass(idx,0,total)}" onclick="handleCfClick('${stageId}',${idx},${b.id})">
-    <div class="cf-db-split ${idx%2===1?'reverse':''}">
-      <span class="card-cat-pill">${esc(b.spec||'SQL / CSV')}</span>
-      <span class="cf-price-badge">S/ ${b.price}</span>
-      <div class="cf-db-art"><img src="${encodeURI(artImg)}" alt="Data Vault" loading="lazy" decoding="async"></div>
-      <div class="cf-db-sample"><img src="${encodeURI(sampleImg)}" alt="Muestra real" loading="lazy" decoding="async"></div>
-    </div>
-    <div class="card-body">
-      <h4 class="card-title">${esc(b.t)}</h4>
-      <p class="card-desc">${esc(b.d)}</p>
-      <div class="card-footer">
-        <span class="card-status-txt">Muestra Verificada · S/ ${b.price}</span>
-        <span class="card-cta-txt">Ver DB →</span>
       </div>
     </div>
   </div>`;
@@ -1047,58 +726,7 @@ function renderCoverflowSection(title,subText,stageId,items,cardBuilder,isPoster
   </div>`;
 }
 
-const detalleHeroShowcase=(b)=>{
-  return `<div class="detalle-hero-card" onclick="go('book',${b.id})">
-    <div class="detalle-video-box">
-      <div class="video-top-badges">
-        <span class="poster-cat-pill">▶ MUESTRA CON AUDIO</span>
-        <button type="button" id="detalleAudioBtn" class="audio-toggle-btn" onclick="toggleHeroVideoAudio(event)"><span class="ico" style="width:14px;height:14px">${SVG.volOff}</span> Activar Audio</button>
-      </div>
-      <video id="detalleHeroVid" src="${esc(b.video)}" autoplay loop muted playsinline preload="metadata"></video>
-    </div>
-    <div class="detalle-info-side">
-      <div>
-        <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:8px">
-          <span class="edition-pill">Detalle Digital Personalizado</span>
-          <span class="tag vip">Incluye Audio &amp; Música</span>
-        </div>
-        <h3 style="margin:0 0 8px;font-size:19px;font-weight:800;text-transform:uppercase">${esc(b.t)}</h3>
-        <p style="margin:0 0 14px;font-size:13.5px;color:var(--mu);line-height:1.5">${esc(b.d)}</p>
-        <div class="detalle-price-row"><span style="font-size:14px;font-weight:800;color:var(--rose)">Precio:</span><span class="detalle-price-big">S/ ${b.price}</span><span style="font-size:12px;color:var(--mu);font-weight:700">.00</span></div>
-      </div>
-      <div class="detalle-actions-row">
-        <button onclick="event.stopPropagation();go('book',${b.id})">Pedir detalle · S/ ${b.price}</button>
-        ${b.demoUrl?`<a class="btn-link g" href="${esc(b.demoUrl)}" target="_blank" rel="noopener" onclick="event.stopPropagation()"><span class="ico">${SVG.ext}</span> Ver Demo Web</a>`:''}
-      </div>
-    </div>
-  </div>`;
-};
-
 function setCat(c){cat=c;render()}
-function setHospital(h,bId){medForm.hospital=h;if(typeof bId==='number')render()}
-function syncMedField(f,v){medForm[f]=v}
-
-function sendMedicalTelegram(bId){
-  const b=books.find(x=>x.id===bId);
-  const dni=(medForm.dni||'').trim(),fechas=(medForm.fechas||'').trim(),motivo=(medForm.motivo||'').trim();
-  if(!dni||dni.length<8){toast('Ingresa un DNI válido (8 dígitos)');$('mf_dni')?.focus();return}
-  if(!fechas){toast('Indica las fechas solicitadas');$('mf_fechas')?.focus();return}
-  if(!motivo){toast('Describe el caso o motivo');$('mf_motivo')?.focus();return}
-  const orderCode=orderCodes[b.id]||(orderCodes[b.id]='MED-'+Math.floor(1000+Math.random()*9000));
-  const msg=[`Hola @${TG_USER}, solicito un trámite médico en Merkadito Karma:`,``,`• Servicio: ${b.t}`,`• Establecimiento: ${medForm.hospital}`,`• DNI: ${dni}`,`• Días: ${medForm.dias}`,`• Fechas: ${fechas}`,`• Motivo: ${motivo}`,`• Precio: S/ 10.00`,`• Código: ${orderCode}`].join('\n');
-  window.open(TG_URL+'?text='+encodeURIComponent(msg),'_blank');
-}
-
-function buy(pid){
-  const p=PLANS.find(x=>x.id===pid);if(!p)return;
-  const msg=`Hola @${TG_USER}, deseo adquirir el Plan ${p.n} (S/ ${p.p}) en Merkadito Karma`;
-  window.open(TG_URL+'?text='+encodeURIComponent(msg),'_blank');
-}
-function buyPromo(pid){
-  const pr=PROMOS.find(x=>x.id===pid);if(!pr)return;
-  const msg=`Hola @${TG_USER}, deseo adquirir la promoción ${pr.n} (S/ ${pr.p}) en Merkadito Karma`;
-  window.open(TG_URL+'?text='+encodeURIComponent(msg),'_blank');
-}
 
 function render(){
   clearAllCoverflows();head();
@@ -1107,28 +735,15 @@ function render(){
   if(view==='home'){
     const qEl=$('q')||$('qMob');
     const q=(qEl?qEl.value:'').toLowerCase();
-    const l=books.filter(b=>(b.t+b.o+b.c+b.d+(b.spec||'')).toLowerCase().includes(q)&&(cat==='Todos'||b.c===cat));
+    const l=books.filter(b=>(b.t+b.o+b.c+b.d).toLowerCase().includes(q)&&(cat==='Todos'||b.c===cat));
 
-    const cardCats=['Clases','Detalles','Base de datos','Scripts','Descansos médicos','Recetas médicas'];
-    const wideList=l.filter(b=>!b.poster&&!cardCats.includes(b.c));
+    const wideList=l.filter(b=>!b.poster);
     const posterList=l.filter(b=>b.poster);
-    const clasesList=l.filter(b=>b.c==='Clases');
-    const detallesList=l.filter(b=>b.c==='Detalles');
-    const dbList=l.filter(b=>b.c==='Base de datos');
-    const scriptsList=l.filter(b=>b.c==='Scripts');
-    const descansosList=l.filter(b=>b.c==='Descansos médicos');
-    const recetasList=l.filter(b=>b.c==='Recetas médicas');
 
     m.innerHTML=`
-    ${renderCoverflowSection('Métodos Destacados',`${wideList.length} destacados`,'cf-wide',wideList,(sid,b,i,tot)=>cfWideCard(sid,b,i,tot),false)}
+    ${renderCoverflowSection('Métodos Destacados',`${wideList.length} disponibles`,'cf-wide',wideList,(sid,b,i,tot)=>cfWideCard(sid,b,i,tot),false)}
     ${renderCoverflowSection('Guías & Métodos Especiales',`${posterList.length} disponibles`,'cf-posters',posterList,(sid,b,i,tot)=>cfPosterCard(sid,b,i,tot),true)}
-    ${renderCoverflowSection('Clases',`${clasesList.length} cursos`,'cf-clases',clasesList,(sid,b,i,tot)=>cfRichCard(sid,b,i,tot,SVG.grad,'edu'),false)}
-    ${detallesList.length?`<div class="sec-label"><h3>Detalles</h3><div class="sec-label-right"><span class="sec-sub-info">Detalle Web Interactivo con Audio · S/ 10</span></div></div>${detallesList.map(b=>detalleHeroShowcase(b)).join('')}`:''}
-    ${renderCoverflowSection('Base de Datos',`${dbList.length} disponibles · S/ 90`,'cf-db',dbList,(sid,b,i,tot)=>cfDbCard(sid,b,i,tot),false)}
-    ${renderCoverflowSection('Scripts',`${scriptsList.length} disponibles · S/ 45`,'cf-scripts',scriptsList,(sid,b,i,tot)=>cfRichCard(sid,b,i,tot,SVG.code,''),false)}
-    ${renderCoverflowSection('Descansos Médicos','Todo a S/ 10','cf-descansos',descansosList,(sid,b,i,tot)=>cfRichCard(sid,b,i,tot,SVG.medDoc,'med'),false)}
-    ${renderCoverflowSection('Recetas Médicas','Todo a S/ 10','cf-recetas',recetasList,(sid,b,i,tot)=>cfRichCard(sid,b,i,tot,SVG.rx,'med'),false)}
-    ${!l.length?'<p style="color:var(--mu)">No se encontraron resultados.</p>':''}`;
+    ${!l.length?'<p style="color:var(--mu);text-align:center;padding:40px 0">No se encontraron resultados.</p>':''}`;
 
     initAllCoverflows();
   }
@@ -1136,13 +751,13 @@ function render(){
     m.innerHTML=`
     <div class="watch-topbar">
       <button class="btn-back" onclick="setCat('Todos');go('home')"><span class="ico">${SVG.back}</span> Volver al catálogo</button>
-      <span style="font-size:12px;color:var(--mu)">Merkadito Karma · Garantía &amp; Comprobantes</span>
+      <span style="font-size:12px;color:var(--mu)">Merkadito Karma · Comprobantes</span>
     </div>
     <div class="refs-hero-luxury">
       <div class="refs-hero-left">
         <span class="refs-hero-pill">COMPROBANTES OFICIALES VERIFICADOS</span>
         <h2>Referencias Verificadas · Merkadito Karma</h2>
-        <p>Vouchers reales de pagos confirmados y activaciones inmediatas gestionadas directamente por <b>@${TG_USER}</b>.</p>
+        <p>Vouchers reales de pagos confirmados y entregas inmediatas gestionadas directamente por <b>@${TG_USER}</b>.</p>
       </div>
     </div>
     <div class="ref-carousel-box">
@@ -1176,38 +791,52 @@ function render(){
   }
   else if(view==='book'){
     const b=books.find(x=>x.id===curB);if(!b){go('home');return}
-    const isMedical=(b.c==='Descansos médicos'||b.c==='Recetas médicas'),isDb=(b.c==='Base de datos');
-    const displayPrice=isMedical?10:b.price;
     const orderCode=orderCodes[b.id]||(orderCodes[b.id]='ORD-'+Math.floor(1000+Math.random()*9000));
-    const tgMsg=`Hola @${TG_USER}, deseo adquirir ${b.t} (${b.c}) · S/ ${displayPrice}.00 · Código: ${orderCode}`;
+    const tgMsg=`Hola @${TG_USER}, deseo adquirir ${b.t} (${b.c}) · S/ ${b.price}.00 · Código: ${orderCode}`;
 
-    const checkoutHTML=`<div class="checkout-card"><div class="price-block"><span class="price-kicker">Precio de acceso</span><div class="price-figure"><span class="price-curr">S/</span><span class="price-num">${displayPrice}</span><span class="price-dec">.00</span></div><span class="price-note">Atención directa por Telegram (@${TG_USER})</span></div><div class="checkout-actions">${isMedical?`<button class="btn-tg-solid" onclick="sendMedicalTelegram(${b.id})"><span class="ico">${SVG.send}</span>Enviar ficha · S/ ${displayPrice}</button>`:`<a class="btn-link btn-tg-solid" href="${TG_URL}?text=${encodeURIComponent(tgMsg)}" target="_blank" rel="noopener"><span class="ico">${SVG.send}</span>Pedir por Telegram</a>`}<button class="g" onclick="go('plans')">Ver Planes</button></div></div>`;
+    const checkoutHTML=`<div class="checkout-card">
+      <div class="price-block">
+        <span class="price-kicker">Precio de acceso</span>
+        <div class="price-figure">
+          <span class="price-curr">S/</span>
+          <span class="price-num">${b.price}</span>
+          <span class="price-dec">.00</span>
+        </div>
+        <span class="price-note">Atención directa por Telegram (@${TG_USER})</span>
+      </div>
+      <div class="checkout-actions">
+        <a class="btn-link btn-tg-solid" href="${TG_URL}?text=${encodeURIComponent(tgMsg)}" target="_blank" rel="noopener">
+          <span class="ico">${SVG.send}</span>Pedir por Telegram
+        </a>
+      </div>
+    </div>`;
 
     const detailBody=`<div class="detail-body">
-      <div class="detail-title-row"><h2>${esc(b.t)}</h2><span class="edition-pill">${esc(b.spec||b.c)}</span></div>
-      <p style="color:var(--mu);font-size:14px;line-height:1.55;margin:0 0 18px">${esc(b.d)}</p>
-      ${(b.video||b.demoUrl)?`<div class="web-showcase-box">${b.video?`<video class="web-showcase-video" src="${esc(b.video)}" controls playsinline preload="metadata"></video>`:''}<div class="web-showcase-bar"><div class="web-showcase-url"><span class="ico rose">${SVG.globe}</span><span>${esc(b.demoUrl||'Muestra en video')}</span></div>${b.demoUrl?`<a class="btn-link btn-demo-live" href="${esc(b.demoUrl)}" target="_blank" rel="noopener">Abrir Demo</a>`:''}</div></div>`:''}
-      ${isDb?`<div class="db-samples-box"><b style="font-size:13px">Muestras Reales · S/ 90</b><div class="db-samples-grid"><div class="db-sample-item"><img src="${encodeURI(DB_ART_POOL[b.id%DB_ART_POOL.length])}"></div>${DB_SAMPLE_IMGS.map(im=>`<div class="db-sample-item"><img src="${esc(im)}"></div>`).join('')}</div></div>`:''}
-      ${isMedical?`<div class="med-survey-box"><div class="med-survey-head"><h4>Ficha de Datos Médicos</h4><span class="tag vip">Tarifa Única S/ 10</span></div><div class="med-field" style="margin-bottom:12px"><label>Establecimiento</label><div class="hosp-pills">${['EsSalud','MINSA','Clínica Internacional'].map(h=>`<button type="button" class="hosp-opt ${medForm.hospital===h?'act':''}" onclick="setHospital('${h}',${b.id})">${h} (S/ 10)</button>`).join('')}</div></div><div class="med-grid"><div class="med-field"><label>DNI</label><input id="mf_dni" maxlength="8" placeholder="74859612" value="${esc(medForm.dni)}" oninput="syncMedField('dni',this.value.replace(/\\D/g,''))"></div><div class="med-field"><label>Días</label><select onchange="syncMedField('dias',this.value)">${['1 día','2 días','3 días','5 días','Solo receta'].map(d=>`<option ${medForm.dias===d?'selected':''}>${d}</option>`).join('')}</select></div><div class="med-field full"><label>Fechas</label><input id="mf_fechas" placeholder="Del 15/12/2026 al 17/12/2026" value="${esc(medForm.fechas)}" oninput="syncMedField('fechas',this.value)"></div><div class="med-field full"><label>Motivo</label><textarea id="mf_motivo" rows="2" placeholder="Describe el caso..." oninput="syncMedField('motivo',this.value)">${esc(medForm.motivo)}</textarea></div></div></div>`:''}
+      <div class="detail-title-row"><h2>${esc(b.t)}</h2><span class="edition-pill">${esc(b.c)}</span></div>
+      <p style="color:var(--tx-soft);font-size:14px;line-height:1.6;margin:0 0 20px">${esc(b.d)}</p>
       ${checkoutHTML}
     </div>`;
 
     m.innerHTML=`
-    <div class="watch-topbar"><button class="btn-back" onclick="setCat('Todos');go('home')"><span class="ico">${SVG.back}</span>Volver al catálogo</button><span style="font-size:12px;color:var(--mu)">Catálogo / ${esc(b.c)}</span></div>
-    <div class="sec"><div>
-      ${b.poster?`<div class="detail-hero is-poster"><div class="detail-poster-side"><img src="${esc(b.img)}"></div>${detailBody}</div>`:`<div class="detail-hero">${b.img&&!b.video&&!isDb?`<div class="detail-banner"><img src="${esc(b.img)}"></div>`:''}${detailBody}</div>`}
+    <div class="watch-topbar">
+      <button class="btn-back" onclick="setCat('Todos');go('home')"><span class="ico">${SVG.back}</span>Volver al catálogo</button>
+      <span style="font-size:12px;color:var(--mu)">Catálogo / ${esc(b.c)}</span>
     </div>
-    <div><b>Más en Merkadito Karma</b><br><br>${books.filter(x=>x.id!==b.id).slice(0,6).map(x=>`<div class="rel" onclick="go('book',${x.id})"><div class="rel-mini">${x.video?`<video src="${esc(x.video)}" muted preload="none"></video>`:(x.img?`<img src="${esc(x.img)}" loading="lazy">`:esc(x.c.slice(0,6)))}</div><div><h5>${esc(x.t)}</h5><p>${esc(x.c)} · S/ ${x.price}</p></div></div>`).join('')}</div></div>`;
-  }
-  else if(view==='plans'){
-    m.innerHTML=`
-    <div class="watch-topbar"><button class="btn-back" onclick="setCat('Todos');go('home')"><span class="ico">${SVG.back}</span> Volver al catálogo</button></div>
-    <div class="plans-wrap">
-      <div class="plans-hero-banner"><span class="tag vip">✦ EDICIÓN INVIERNO · MEMBRESÍAS</span><h2>Planes VIP · Merkadito Karma</h2><p>Accede a todo el catálogo digital o elige un pack promocional a medida.</p></div>
-      <div class="sec-label"><h3>Membresías VIP · Acceso Total</h3><div class="sec-label-right"><span class="sec-sub-info">Permanente a S/ 269</span></div></div>
-      <div class="plans-grid">${PLANS.map(p=>`<div class="pl ${p.hot||p.id==='v'?'hot':''}"><div class="pl-bg" style="background-image:url('${encodeURI(p.img)}')"></div><div><span class="pl-ribbon ${p.id==='v'?'vip-gold':''}">${esc(p.badge)}</span><h3>Plan ${p.n}</h3><div class="pr">S/ ${p.p}</div><small>${esc(p.desc)}</small><ul class="pl-perks">${p.perks.map(pk=>`<li><span class="ico">${SVG.check}</span><span>${esc(pk)}</span></li>`).join('')}</ul></div><button style="width:100%" onclick="buy('${p.id}')">Adquirir Plan ${p.n}</button></div>`).join('')}</div>
-      <div class="sec-label"><h3>Promociones &amp; Packs Variados</h3><div class="sec-label-right"><span class="sec-sub-info">Descuentos directos</span></div></div>
-      <div class="plans-grid">${PROMOS.map(pr=>`<div class="pl ${pr.hot?'hot':''}"><div class="pl-bg" style="background-image:url('${encodeURI(pr.img)}')"></div><div><span class="pl-ribbon ${pr.hot?'':'save'}">${esc(pr.tag)}</span><h3>${esc(pr.n)}</h3><div class="pr">S/ ${pr.p}</div><div class="old-pr">Antes S/ ${pr.old}</div><small>${esc(pr.desc)}</small><ul class="pl-perks">${pr.perks.map(pk=>`<li><span class="ico">${SVG.check}</span><span>${esc(pk)}</span></li>`).join('')}</ul></div><button class="${pr.hot?'':'g'}" style="width:100%" onclick="buyPromo('${pr.id}')">Solicitar Promo · S/ ${pr.p}</button></div>`).join('')}</div>
+    <div class="sec">
+      <div>
+        ${b.poster
+          ?`<div class="detail-hero is-poster"><div class="detail-poster-side"><img src="${encodeURI(b.img)}" alt="${esc(b.t)}"></div>${detailBody}</div>`
+          :`<div class="detail-hero"><div class="detail-banner"><img src="${encodeURI(b.img)}" alt="${esc(b.t)}"></div>${detailBody}</div>`}
+      </div>
+      <div>
+        <b style="color:#fff;font-size:14px">Más en Merkadito Karma</b><br><br>
+        ${books.filter(x=>x.id!==b.id).map(x=>`
+          <div class="rel" onclick="go('book',${x.id})">
+            <div class="rel-mini"><img src="${encodeURI(x.img)}" loading="lazy" alt="${esc(x.t)}"></div>
+            <div><h5>${esc(x.t)}</h5><p>${esc(x.c)} · S/ ${x.price}</p></div>
+          </div>
+        `).join('')}
+      </div>
     </div>`;
   }
 }
@@ -1218,7 +847,7 @@ function render(){
   if(!c)return;
   const ctx=c.getContext('2d');
   let w=0,h=0,flakes=[];
-  const count=window.innerWidth<=900?22:38;
+  const count=window.innerWidth<=900?20:36;
 
   function resize(){w=c.width=window.innerWidth;h=c.height=window.innerHeight}
   resize();
@@ -1226,15 +855,14 @@ function render(){
 
   for(let i=0;i<count;i++){
     flakes.push({
-      x:Math.random()*w,y:Math.random()*h,r:Math.random()*1.7+0.6,
-      vy:Math.random()*0.55+0.25,vx:(Math.random()-0.5)*0.35,o:Math.random()*0.45+0.2
+      x:Math.random()*w,y:Math.random()*h,r:Math.random()*1.6+0.5,
+      vy:Math.random()*0.5+0.2,vx:(Math.random()-0.5)*0.3,o:Math.random()*0.4+0.15
     });
   }
 
   function draw(){
     if(!document.hidden){
       ctx.clearRect(0,0,w,h);
-      const isDark=document.documentElement.dataset.theme==='dark';
       for(let i=0;i<flakes.length;i++){
         const f=flakes[i];
         f.y+=f.vy;f.x+=f.vx;
@@ -1243,7 +871,7 @@ function render(){
         if(f.x<-6)f.x=w+6;
         ctx.beginPath();
         ctx.arc(f.x,f.y,f.r,0,Math.PI*2);
-        ctx.fillStyle=isDark?`rgba(255,255,255,${f.o})`:`rgba(180,190,200,${f.o+0.15})`;
+        ctx.fillStyle=`rgba(255,255,255,${f.o})`;
         ctx.fill();
       }
     }
