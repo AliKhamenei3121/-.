@@ -22,37 +22,37 @@
 <link rel="apple-touch-icon" href="karmaaa.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Great+Vibes&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-/* PALETA: OBSIDIANA + MAGENTA NEÓN / ROSA CARMESÍ + DORADO SUAVE + AZUL TELEGRAM */
+/* PALETA: OBSIDIANA + MAGENTA CARMESÍ + DORADO CHAMPÁN + AZUL TELEGRAM */
 :root{
-  --bg:#050308;
-  --bg2:#0b0711;
-  --card:#120c1a;
-  --card-2:#171022;
-  --tx:#f8f3f7;
-  --tx-soft:#d9ced7;
-  --mu:#9a8c98;
+  --bg:#060409;
+  --bg2:#0d0813;
+  --card:#140d1d;
+  --card-2:#1b1227;
+  --tx:#f7f2f6;
+  --tx-soft:#d6cad4;
+  --mu:#978895;
   --bd:rgba(255,105,180,.13);
   --bd-strong:rgba(255,105,180,.26);
-  --neon:#ff2e93;
-  --rose:#e61c6e;
-  --pink:#ff6ab5;
-  --rose-soft:rgba(255,46,147,.14);
-  --gold:#f0cf91;
+  --neon:#ff2e86;
+  --rose:#d91966;
+  --pink:#ff6ab0;
+  --rose-soft:rgba(255,46,134,.14);
+  --gold:#ebd098;
   --tg:#29a9eb;
   --tg-deep:#127bb8;
   --sh:0 14px 36px rgba(0,0,0,.62);
-  --sh-lg:0 28px 64px rgba(0,0,0,.84);
-  --hd-bg:rgba(7,4,11,.84);
+  --sh-lg:0 28px 66px rgba(0,0,0,.86);
+  --hd-bg:rgba(8,5,12,.88);
 }
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
 html,body{
   margin:0;padding:0;width:100%;max-width:100%;
   background:
-    radial-gradient(ellipse 80% 45% at 50% -10%,rgba(255,46,147,.16),transparent 70%),
-    radial-gradient(ellipse 50% 40% at 88% 35%,rgba(148,38,255,.1),transparent 70%),
-    radial-gradient(ellipse 45% 40% at 10% 80%,rgba(255,46,147,.08),transparent 70%),
+    radial-gradient(ellipse 80% 42% at 50% -10%,rgba(255,46,134,.14),transparent 70%),
+    radial-gradient(ellipse 48% 38% at 88% 32%,rgba(128,42,255,.1),transparent 70%),
+    radial-gradient(ellipse 45% 40% at 10% 82%,rgba(255,46,134,.08),transparent 70%),
     var(--bg);
   color:var(--tx);
   font-family:'Plus Jakarta Sans',system-ui,-apple-system,sans-serif;
@@ -65,67 +65,22 @@ a{color:inherit;text-decoration:none}
 button{
   font-family:inherit;cursor:pointer;border:none;border-radius:12px;padding:10px 18px;
   font-weight:700;font-size:13px;
-  background:linear-gradient(135deg,#b5145a 0%,var(--neon) 100%);
+  background:linear-gradient(135deg,#aa1350 0%,var(--neon) 100%);
   color:#fff;display:inline-flex;align-items:center;justify-content:center;gap:7px;
-  box-shadow:0 8px 22px rgba(255,46,147,.26);
+  box-shadow:0 8px 22px rgba(255,46,134,.25);
   transition:transform .18s ease,box-shadow .22s ease,filter .2s ease;
 }
-button:hover{transform:translateY(-1px);box-shadow:0 10px 28px rgba(255,46,147,.42);filter:brightness(1.06)}
+button:hover{transform:translateY(-1px);box-shadow:0 10px 28px rgba(255,46,134,.4);filter:brightness(1.06)}
 button:active{transform:translateY(0)}
 button.g{background:var(--card-2);color:var(--tx);border:1px solid var(--bd-strong);box-shadow:none}
-button.g:hover{border-color:var(--neon);color:#fff;box-shadow:0 0 18px rgba(255,46,147,.2)}
-
-/* BARRA / BOTÓN PREMIUM DE TELEGRAM */
-.btn-tg-bar{
-  position:relative;overflow:hidden;
-  display:inline-flex;align-items:center;gap:10px;
-  padding:6px 14px 6px 7px;border-radius:999px;
-  background:linear-gradient(135deg,rgba(18,123,184,.28),rgba(41,169,235,.16));
-  border:1px solid rgba(56,192,255,.42);
-  box-shadow:0 8px 26px rgba(41,169,235,.22),inset 0 1px 0 rgba(255,255,255,.16);
-  backdrop-filter:blur(10px);
-  transition:transform .2s ease,box-shadow .24s ease,border-color .22s ease;
-}
-.btn-tg-bar::after{
-  content:'';position:absolute;inset:0;
-  background:linear-gradient(110deg,transparent 25%,rgba(255,255,255,.18) 50%,transparent 75%);
-  transform:translateX(-120%);transition:transform .65s ease;pointer-events:none;
-}
-.btn-tg-bar:hover{
-  transform:translateY(-1px);
-  border-color:rgba(115,214,255,.78);
-  box-shadow:0 12px 32px rgba(41,169,235,.4),inset 0 1px 0 rgba(255,255,255,.26);
-}
-.btn-tg-bar:hover::after{transform:translateX(120%)}
-.tg-icon-chip{
-  width:30px;height:30px;border-radius:50%;
-  background:linear-gradient(135deg,#127bb8,#29a9eb 60%,#5cd0ff);
-  display:flex;align-items:center;justify-content:center;color:#fff;
-  box-shadow:0 4px 14px rgba(41,169,235,.45);flex-shrink:0;
-}
-.tg-text{display:flex;flex-direction:column;line-height:1.12;text-align:left}
-.tg-kicker{font-size:9px;font-weight:800;letter-spacing:.9px;text-transform:uppercase;color:#8ee0ff;display:flex;align-items:center;gap:5px}
-.tg-live-dot{width:6px;height:6px;border-radius:50%;background:#4dffb8;box-shadow:0 0 8px #4dffb8;animation:pulseDot 1.8s infinite}
-@keyframes pulseDot{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.55;transform:scale(.85)}}
-.tg-handle{font-size:12.5px;font-weight:800;color:#fff;letter-spacing:.2px}
-.tg-arrow{color:#8ee0ff;font-size:12px;font-weight:800;margin-left:2px;transition:transform .2s ease}
-.btn-tg-bar:hover .tg-arrow{transform:translate(2px,-1px)}
-
-.btn-link{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:11px 20px;border-radius:12px;font-weight:700;font-size:13px;cursor:pointer;transition:transform .18s ease,box-shadow .22s ease,filter .2s ease}
-.btn-link:hover{transform:translateY(-1px)}
-.btn-tg-solid{
-  background:linear-gradient(135deg,var(--tg-deep),var(--tg) 65%,#49c5ff);
-  color:#fff!important;border:1px solid rgba(255,255,255,.22);
-  box-shadow:0 10px 26px rgba(41,169,235,.34);
-}
-.btn-tg-solid:hover{filter:brightness(1.06);box-shadow:0 12px 32px rgba(41,169,235,.48)}
+button.g:hover{border-color:var(--neon);color:#fff}
 
 .ico{width:17px;height:17px;display:inline-flex;align-items:center;justify-content:center;flex-shrink:0}
 .ico svg{width:100%;height:100%;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .ico.rose{color:var(--pink)}.ico.tg-c{color:var(--tg)}
 
-/* PARTÍCULAS SUTILES */
-#ambientGlow{position:fixed;inset:0;width:100vw;height:100vh;pointer-events:none;z-index:1;opacity:.45}
+/* PARTÍCULAS AMBIENTALES */
+#ambientGlow{position:fixed;inset:0;width:100vw;height:100vh;pointer-events:none;z-index:1;opacity:.42}
 
 /* ESCUDO ANTI-INSPECCIÓN */
 .sec-shield{position:fixed;inset:0;z-index:9999;background:rgba(4,2,7,.93);display:none;align-items:center;justify-content:center;padding:20px;backdrop-filter:blur(8px)}
@@ -133,65 +88,80 @@ button.g:hover{border-color:var(--neon);color:#fff;box-shadow:0 0 18px rgba(255,
 @keyframes fadeModal{from{opacity:0;transform:scale(.97)}to{opacity:1;transform:scale(1)}}
 .sec-shield-box{
   position:relative;width:100%;max-width:410px;margin:auto;
-  background:radial-gradient(circle at 50% 0%,rgba(255,46,147,.22),transparent 65%),linear-gradient(165deg,#191024 0%,#0b0710 100%);
+  background:radial-gradient(circle at 50% 0%,rgba(255,46,134,.2),transparent 65%),linear-gradient(165deg,#1a1126 0%,#0b0711 100%);
   border:1px solid var(--bd-strong);border-radius:24px;padding:32px 28px 26px;text-align:center;color:var(--tx);box-shadow:var(--sh-lg);
 }
-.sec-shield-logo{width:76px;height:76px;margin:0 auto 16px;border-radius:20px;background:#0b0710;border:1px solid var(--bd-strong);padding:4px;overflow:hidden}
+.sec-shield-logo{width:76px;height:76px;margin:0 auto 16px;border-radius:20px;background:#0b0711;border:1px solid var(--bd-strong);padding:4px;overflow:hidden}
 .sec-shield-logo img{width:100%;height:100%;object-fit:cover;border-radius:14px}
 .dev-lock-pill{
   display:inline-flex;align-items:center;gap:7px;padding:5px 13px;border-radius:999px;
-  background:var(--rose-soft);border:1px solid var(--bd-strong);color:#ffd1e8;
+  background:var(--rose-soft);border:1px solid var(--bd-strong);color:#ffd1e6;
   font-size:10.5px;font-weight:800;letter-spacing:1.1px;text-transform:uppercase;margin-bottom:12px;
 }
 
 /* TOASTS */
-.toast-box{position:fixed;bottom:20px;right:20px;z-index:9500;display:flex;flex-direction:column;gap:8px;pointer-events:none}
+.toast-box{position:fixed;bottom:98px;right:24px;z-index:9500;display:flex;flex-direction:column;gap:8px;pointer-events:none}
 .toast{background:var(--card-2);color:var(--tx);border:1px solid var(--bd-strong);padding:11px 16px;border-radius:12px;font-size:13px;font-weight:600;box-shadow:var(--sh-lg);display:flex;align-items:center;gap:9px;animation:fadeModal .2s ease}
 
-/* HEADER ÚNICO Y LIMPIO */
+/* HEADER SERIO, LIMPIO Y PROFESIONAL */
 header{
   position:sticky;top:0;z-index:820;
   background:var(--hd-bg);
-  border-bottom:1px solid rgba(255,105,180,.1);
-  backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);
+  border-bottom:1px solid rgba(255,255,255,.08);
+  backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);
 }
 .hd-main-bar{
   max-width:1360px;margin:0 auto;
-  display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:16px;
+  display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:18px;
   height:78px;padding:0 28px;
 }
 .hd-left{display:flex;align-items:center;gap:12px;position:relative}
 .hd-right{display:flex;align-items:center;justify-content:flex-end;gap:10px}
 
-/* FIRMA TIPOGRÁFICA MEJORADA: MERKADITO KARMA */
-.hd-center-brand{display:inline-flex;flex-direction:column;align-items:center;justify-content:center;cursor:pointer;padding:2px 12px;user-select:none}
-.brand-wordmark{display:inline-flex;align-items:baseline;gap:10px;transition:transform .24s ease,filter .24s ease}
-.hd-center-brand:hover .brand-wordmark{transform:translateY(-1px) scale(1.025);filter:drop-shadow(0 0 22px rgba(255,46,147,.42))}
+/* MARCA SERIA Y CORPORATIVA: MERKADITO KARMA */
+.hd-center-brand{display:inline-flex;flex-direction:column;align-items:center;justify-content:center;cursor:pointer;padding:2px 10px;user-select:none}
+.brand-wordmark{display:inline-flex;align-items:center;gap:9px;transition:opacity .2s ease,transform .2s ease}
+.hd-center-brand:hover .brand-wordmark{opacity:.94;transform:translateY(-1px)}
 .brand-name{
-  font-family:'Great Vibes',cursive;
-  font-weight:400;font-size:48px;line-height:1;letter-spacing:.4px;
-  background:linear-gradient(135deg,#ffffff 0%,#ffd7ec 35%,#ff4da6 72%,#e61c6e 100%);
-  -webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;
-  filter:drop-shadow(0 2px 12px rgba(255,46,147,.28));
+  font-family:'Cinzel',serif;
+  font-weight:700;font-size:21px;letter-spacing:3.6px;text-transform:uppercase;
+  color:#ffffff;
 }
+.brand-sep{width:1px;height:18px;background:linear-gradient(180deg,transparent,rgba(235,208,152,.7),transparent)}
 .brand-inc{
-  font-family:'Cinzel',serif;font-weight:800;font-size:15px;letter-spacing:5px;text-transform:uppercase;
-  background:linear-gradient(135deg,#fff0cc 0%,var(--gold) 58%,#c59247 100%);
+  font-family:'Cinzel',serif;
+  font-weight:800;font-size:21px;letter-spacing:4px;text-transform:uppercase;
+  background:linear-gradient(135deg,#fff3d6 0%,var(--gold) 58%,#c49247 100%);
   -webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;
-  transform:translateY(-3px);
 }
-.brand-sub-line{
-  width:72%;height:1px;margin-top:2px;border-radius:99px;
-  background:linear-gradient(90deg,transparent,rgba(255,46,147,.6),rgba(240,207,145,.6),transparent);
-  opacity:.75;
+.brand-caption{
+  margin-top:3px;font-size:9px;font-weight:700;letter-spacing:3.4px;text-transform:uppercase;
+  color:var(--mu);
 }
 
+/* ENLACE AL GRUPO GENERAL EN HEADER */
+.btn-group-pill{
+  display:inline-flex;align-items:center;gap:8px;
+  padding:9px 16px;border-radius:999px;
+  font-size:12px;font-weight:700;letter-spacing:.3px;color:var(--tx);
+  background:rgba(255,255,255,.04);
+  border:1px solid rgba(255,255,255,.14);
+  transition:all .2s ease;white-space:nowrap;
+}
+.btn-group-pill:hover{
+  background:rgba(41,169,235,.14);
+  border-color:rgba(41,169,235,.55);
+  color:#fff;transform:translateY(-1px);
+  box-shadow:0 8px 22px rgba(41,169,235,.18);
+}
+.btn-group-pill .gp-dot{width:6px;height:6px;border-radius:50%;background:var(--tg);box-shadow:0 0 8px var(--tg)}
+
 /* BUSCADOR EN VIVO */
-.search-wrap{position:relative;flex:1;max-width:310px}
+.search-wrap{position:relative;flex:1;max-width:300px}
 .search-editorial{
-  display:flex;align-items:center;gap:8px;height:42px;padding:0 15px;
-  border-radius:999px;border:1px solid var(--bd-strong);
-  background:rgba(18,12,26,.9);width:100%;
+  display:flex;align-items:center;gap:8px;height:40px;padding:0 15px;
+  border-radius:999px;border:1px solid rgba(255,255,255,.12);
+  background:rgba(20,13,29,.88);width:100%;
   transition:border-color .2s,box-shadow .2s,background .2s;
 }
 .search-editorial:focus-within{border-color:var(--neon);background:var(--card-2);box-shadow:0 0 0 3px var(--rose-soft)}
@@ -209,7 +179,7 @@ header{
 .ls-item{display:flex;align-items:center;gap:10px;padding:8px;border-radius:11px;cursor:pointer;transition:background .15s}
 .ls-item:hover{background:var(--card-2)}
 .ls-thumb{width:46px;height:46px;border-radius:9px;overflow:hidden;background:#09060d;flex-shrink:0}
-.ls-thumb img{width:100%;height:100%;object-fit:cover;object-position:center top}
+.ls-thumb img,.ls-thumb video{width:100%;height:100%;object-fit:cover;object-position:center top}
 .ls-meta{min-width:0;flex:1}
 .ls-title{font-size:12.5px;font-weight:800;color:var(--tx);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .ls-cat{font-size:11px;color:var(--mu);margin-top:2px}
@@ -217,27 +187,27 @@ header{
 .ls-empty{padding:18px 10px;text-align:center;font-size:12.5px;color:var(--mu)}
 
 /* CONTENIDO PRINCIPAL */
-main{width:100%;min-width:0;padding:24px 32px 92px;position:relative;z-index:2}
+main{width:100%;min-width:0;padding:24px 32px 106px;position:relative;z-index:2}
 .main-inner{max-width:1360px;margin:0 auto}
 
 .sec-label{
   display:flex;align-items:center;justify-content:space-between;gap:12px;
-  margin:8px 0 18px;padding-bottom:12px;border-bottom:1px solid var(--bd);
+  margin:8px 0 18px;padding-bottom:12px;border-bottom:1px solid rgba(255,255,255,.08);
 }
 .sec-label h3{
-  margin:0;font-size:15px;font-weight:800;letter-spacing:1.1px;text-transform:uppercase;color:#fff;
-  display:flex;align-items:center;gap:9px;
+  margin:0;font-size:14.5px;font-weight:800;letter-spacing:1.4px;text-transform:uppercase;color:#fff;
+  display:flex;align-items:center;gap:10px;
 }
 .sec-label-dot{width:8px;height:8px;border-radius:50%;background:var(--neon);box-shadow:0 0 12px var(--neon)}
 .sec-sub-info{
   font-size:11.5px;font-weight:700;color:var(--gold);
-  padding:4px 12px;border-radius:999px;background:rgba(240,207,145,.08);border:1px solid rgba(240,207,145,.25);
+  padding:4px 12px;border-radius:999px;background:rgba(235,208,152,.08);border:1px solid rgba(235,208,152,.25);
 }
 
 /* CARRUSEL 3D ÚNICO UNIFICADO */
 .coverflow-section{position:relative;margin-bottom:28px}
 .coverflow-viewport{
-  position:relative;height:420px;perspective:1350px;
+  position:relative;height:430px;perspective:1350px;
   display:flex;align-items:center;justify-content:center;overflow:hidden;touch-action:pan-y;
 }
 .cf-card{
@@ -250,22 +220,22 @@ main{width:100%;min-width:0;padding:24px 32px 92px;position:relative;z-index:2}
 }
 .cf-card.pos-center{
   transform:translate3d(0,0,0) scale(1);opacity:1;z-index:10;
-  border-color:rgba(255,46,147,.62);
-  box-shadow:0 26px 60px rgba(0,0,0,.88),0 0 36px rgba(255,46,147,.2),0 0 0 1px rgba(240,207,145,.16);
+  border-color:rgba(255,46,134,.62);
+  box-shadow:0 26px 60px rgba(0,0,0,.88),0 0 36px rgba(255,46,134,.18),0 0 0 1px rgba(235,208,152,.18);
 }
 .cf-card.pos-left{transform:translate3d(-285px,0,-145px) rotateY(15deg) scale(.86);opacity:.74;z-index:7}
 .cf-card.pos-right{transform:translate3d(285px,0,-145px) rotateY(-15deg) scale(.86);opacity:.74;z-index:7}
-.cf-card.pos-far-left{transform:translate3d(-495px,0,-270px) rotateY(22deg) scale(.72);opacity:.34;z-index:4}
-.cf-card.pos-far-right{transform:translate3d(495px,0,-270px) rotateY(-22deg) scale(.72);opacity:.34;z-index:4}
+.cf-card.pos-far-left{transform:translate3d(-495px,0,-270px) rotateY(22deg) scale(.72);opacity:.32;z-index:4}
+.cf-card.pos-far-right{transform:translate3d(495px,0,-270px) rotateY(-22deg) scale(.72);opacity:.32;z-index:4}
 .cf-card.pos-hidden{transform:translate3d(0,0,-380px) scale(.58);opacity:0;pointer-events:none;z-index:1}
 
-.cf-media{position:relative;height:230px;background:#08050b;overflow:hidden}
+.cf-media{position:relative;height:236px;background:#08050b;overflow:hidden}
 .cf-media::after{
-  content:'';position:absolute;inset:auto 0 0 0;height:44%;
-  background:linear-gradient(to top,rgba(18,12,26,.92),transparent);pointer-events:none;
+  content:'';position:absolute;inset:auto 0 0 0;height:42%;
+  background:linear-gradient(to top,rgba(20,13,29,.92),transparent);pointer-events:none;
 }
-.cf-media img{width:100%;height:100%;object-fit:cover;object-position:center top;transition:transform .42s ease}
-.cf-card.pos-center:hover .cf-media img{transform:scale(1.05)}
+.cf-media img,.cf-media video{width:100%;height:100%;object-fit:cover;object-position:center top;transition:transform .42s ease}
+.cf-card.pos-center:hover .cf-media img,.cf-card.pos-center:hover .cf-media video{transform:scale(1.04)}
 .card-cat-pill{
   position:absolute;top:11px;left:11px;z-index:3;padding:4px 10px;border-radius:999px;
   background:rgba(10,6,15,.82);backdrop-filter:blur(6px);color:#fff;
@@ -273,8 +243,8 @@ main{width:100%;min-width:0;padding:24px 32px 92px;position:relative;z-index:2}
 }
 .cf-price-badge{
   position:absolute;top:11px;right:11px;z-index:3;padding:4px 11px;border-radius:999px;
-  background:linear-gradient(135deg,#b5145a,var(--neon));color:#fff;
-  font-size:11.5px;font-weight:800;box-shadow:0 4px 14px rgba(255,46,147,.4);
+  background:linear-gradient(135deg,#aa1350,var(--neon));color:#fff;
+  font-size:11.5px;font-weight:800;box-shadow:0 4px 14px rgba(255,46,134,.38);
 }
 .card-body{padding:14px 16px 16px}
 .card-title{margin:0 0 6px;font-size:15px;font-weight:800;color:#fff;line-height:1.25;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
@@ -287,10 +257,10 @@ main{width:100%;min-width:0;padding:24px 32px 92px;position:relative;z-index:2}
   width:38px;height:38px;padding:0;border-radius:50%;
   background:var(--card-2);color:var(--tx);border:1px solid var(--bd-strong);box-shadow:var(--sh);
 }
-.cf-circle-btn:hover{border-color:var(--neon);color:#fff;box-shadow:0 0 18px rgba(255,46,147,.32)}
+.cf-circle-btn:hover{border-color:var(--neon);color:#fff;box-shadow:0 0 18px rgba(255,46,134,.3)}
 .car-dots{display:flex;align-items:center;gap:7px;flex-wrap:wrap;justify-content:center}
 .car-dot{width:8px;height:8px;border-radius:999px;background:rgba(255,255,255,.22);cursor:pointer;transition:width .25s ease,background .25s ease}
-.car-dot.act{width:26px;background:linear-gradient(90deg,var(--neon),var(--gold));box-shadow:0 0 12px rgba(255,46,147,.5)}
+.car-dot.act{width:26px;background:linear-gradient(90deg,var(--neon),var(--gold));box-shadow:0 0 12px rgba(255,46,134,.45)}
 
 /* VISTA DE DETALLE Y CHECKOUT */
 .watch-topbar{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:16px}
@@ -300,8 +270,9 @@ main{width:100%;min-width:0;padding:24px 32px 92px;position:relative;z-index:2}
 
 .detail-hero{background:var(--card);border:1px solid var(--bd-strong);border-radius:22px;overflow:hidden;box-shadow:var(--sh-lg)}
 .detail-hero.is-poster{display:grid;grid-template-columns:285px minmax(0,1fr)}
-.detail-poster-side img,.detail-banner img{width:100%;height:100%;object-fit:cover;object-position:center top}
-.detail-banner{max-height:380px;overflow:hidden}
+.detail-poster-side img,.detail-banner img,.detail-banner video{width:100%;height:100%;object-fit:cover;object-position:center top}
+.detail-banner{max-height:420px;background:#08050b;overflow:hidden}
+.detail-banner video{max-height:420px;object-fit:contain;background:#050308}
 .detail-body{padding:26px}
 .detail-title-row{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:10px}
 .detail-title-row h2{margin:0;font-size:23px;font-weight:800;color:#fff}
@@ -309,7 +280,7 @@ main{width:100%;min-width:0;padding:24px 32px 92px;position:relative;z-index:2}
 .checkout-card{
   display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;
   padding:20px 22px;border-radius:18px;
-  background:linear-gradient(145deg,#150e20,#0c0712);border:1px solid var(--bd-strong);
+  background:linear-gradient(145deg,#170f23,#0c0713);border:1px solid var(--bd-strong);
 }
 .price-kicker{display:block;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.6px;color:var(--mu)}
 .price-figure{display:flex;align-items:baseline;gap:3px;margin:2px 0}
@@ -317,54 +288,104 @@ main{width:100%;min-width:0;padding:24px 32px 92px;position:relative;z-index:2}
 .price-num{font-size:34px;font-weight:800;color:#fff}
 .price-dec{font-size:13px;font-weight:700;color:var(--mu)}
 .price-note{font-size:11.5px;color:var(--tx-soft);opacity:.82}
+.btn-link{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:11px 20px;border-radius:12px;font-weight:700;font-size:13px;cursor:pointer;transition:transform .18s ease,box-shadow .22s ease,filter .2s ease}
+.btn-tg-solid{
+  background:linear-gradient(135deg,var(--tg-deep),var(--tg) 65%,#4cc6ff);
+  color:#fff!important;border:1px solid rgba(255,255,255,.22);
+  box-shadow:0 10px 26px rgba(41,169,235,.32);
+}
+.btn-tg-solid:hover{filter:brightness(1.06);transform:translateY(-1px);box-shadow:0 12px 32px rgba(41,169,235,.46)}
 
 /* RELACIONADOS */
 .rel{display:flex;align-items:center;gap:11px;padding:10px;border-radius:13px;background:var(--card);border:1px solid var(--bd);margin-bottom:10px;cursor:pointer;transition:.18s}
 .rel:hover{border-color:var(--neon);transform:translateX(3px);background:var(--card-2)}
 .rel-mini{width:62px;height:48px;border-radius:9px;overflow:hidden;background:#08050b;flex-shrink:0}
-.rel-mini img{width:100%;height:100%;object-fit:cover;object-position:center top}
+.rel-mini img,.rel-mini video{width:100%;height:100%;object-fit:cover;object-position:center top}
 .rel h5{margin:0 0 3px;font-size:12.5px;font-weight:700;color:#fff;line-height:1.25}
 .rel p{margin:0;font-size:11px;color:var(--pink);font-weight:600}
 
+/* BOTÓN CIRCULAR FLOTANTE DE TELEGRAM (@KarmaDoxeo) */
+.tg-float-btn{
+  position:fixed;right:24px;bottom:24px;z-index:880;
+  width:60px;height:60px;border-radius:50%;
+  background:linear-gradient(135deg,#127bb8 0%,#29a9eb 58%,#55ccff 100%);
+  color:#fff;
+  display:flex;align-items:center;justify-content:center;
+  border:1px solid rgba(255,255,255,.3);
+  box-shadow:0 14px 34px rgba(41,169,235,.48),inset 0 1px 0 rgba(255,255,255,.35);
+  animation:tgFloat 3.2s ease-in-out infinite;
+  transition:transform .22s ease,box-shadow .22s ease;
+}
+.tg-float-btn::before{
+  content:'';position:absolute;inset:-6px;border-radius:50%;
+  border:2px solid rgba(41,169,235,.55);
+  animation:tgPulse 2.4s ease-out infinite;
+  pointer-events:none;
+}
+.tg-float-btn:hover{
+  animation-play-state:paused;
+  transform:scale(1.1) translateY(-3px);
+  box-shadow:0 18px 42px rgba(41,169,235,.65);
+}
+.tg-float-tip{
+  position:absolute;right:72px;
+  padding:6px 12px;border-radius:999px;
+  background:rgba(15,10,22,.92);border:1px solid rgba(41,169,235,.42);
+  color:#fff;font-size:11.5px;font-weight:700;white-space:nowrap;
+  box-shadow:var(--sh);pointer-events:none;
+  opacity:0;transform:translateX(8px);transition:all .22s ease;
+}
+.tg-float-btn:hover .tg-float-tip{opacity:1;transform:translateX(0)}
+@keyframes tgFloat{
+  0%,100%{transform:translateY(0)}
+  50%{transform:translateY(-8px)}
+}
+@keyframes tgPulse{
+  0%{transform:scale(.95);opacity:.85}
+  100%{transform:scale(1.38);opacity:0}
+}
+
 /* PIE DE PÁGINA */
-.site-foot{text-align:center;padding:24px 16px 36px;color:var(--mu);font-size:12px;border-top:1px solid var(--bd);margin-top:34px}
+.site-foot{text-align:center;padding:24px 16px 34px;color:var(--mu);font-size:12px;border-top:1px solid rgba(255,255,255,.08);margin-top:34px}
 .site-foot a{color:var(--tg);font-weight:700}
+.site-foot .foot-sep{margin:0 8px;opacity:.4}
 
 /* BÚSQUEDA MÓVIL Y NAVEGACIÓN INFERIOR */
 .mob-search-bar{display:none;padding:8px 12px 10px;background:var(--hd-bg)}
 .mob-nav{
   display:none;position:fixed;bottom:0;left:0;right:0;z-index:850;
-  background:rgba(9,5,14,.94);border-top:1px solid var(--bd);
+  background:rgba(9,5,14,.95);border-top:1px solid rgba(255,255,255,.08);
   padding:6px 10px calc(6px + env(safe-area-inset-bottom));
   justify-content:space-around;backdrop-filter:blur(12px);
 }
-.mob-nav button{background:transparent;color:var(--mu);flex-direction:column;gap:3px;padding:6px 18px;font-size:10.5px;box-shadow:none}
+.mob-nav button{background:transparent;color:var(--mu);flex-direction:column;gap:3px;padding:6px 16px;font-size:10.5px;box-shadow:none}
 .mob-nav button.act{color:var(--pink)}
 
 @media(max-width:1060px){
   .sec,.detail-hero.is-poster{grid-template-columns:1fr}
 }
 @media(max-width:900px){
-  main{padding:16px 12px 92px}
+  main{padding:16px 12px 108px}
   .mob-search-bar{display:block}
   .mob-nav{display:flex}
-  .hd-main-bar{padding:0 12px;height:66px;grid-template-columns:1fr auto 1fr;gap:8px}
-  .brand-wordmark{gap:6px}
-  .brand-name{font-size:36px}
-  .brand-inc{font-size:11px;letter-spacing:3.2px}
-  .search-wrap.desk-only{display:none}
+  .hd-main-bar{padding:0 12px;height:64px;grid-template-columns:1fr;justify-items:center}
+  .hd-left,.hd-right{display:none}
+  .brand-name,.brand-inc{font-size:17px;letter-spacing:2.4px}
+  .brand-caption{font-size:8px;letter-spacing:2.6px}
   .hide-mob{display:none!important}
   input,select,textarea{font-size:16px!important}
-  .coverflow-viewport{height:385px;width:100%;overflow:hidden}
+  .coverflow-viewport{height:390px;width:100%;overflow:hidden}
   .cf-card{width:270px}
-  .cf-media{height:198px}
+  .cf-media{height:200px}
   .cf-card.pos-left{transform:translate3d(-148px,0,-125px) rotateY(14deg) scale(.84)}
   .cf-card.pos-right{transform:translate3d(148px,0,-125px) rotateY(-14deg) scale(.84)}
+  .tg-float-btn{right:16px;bottom:76px;width:54px;height:54px}
+  .tg-float-tip{display:none}
 }
 </style>
 </head>
 <body>
-<!-- PARTÍCULAS SUTILES AMBIENTALES -->
+<!-- PARTÍCULAS AMBIENTALES -->
 <canvas id="ambientGlow"></canvas>
 
 <!-- PANTALLA DE BLOQUEO DE SEGURIDAD -->
@@ -375,18 +396,18 @@ main{width:100%;min-width:0;padding:24px 32px 92px;position:relative;z-index:2}
     </div>
     <div class="dev-lock-pill">SISTEMA BLINDADO · ANTI-INSPECCIÓN</div>
     <h3 style="margin:0 0 8px;font-size:19px;letter-spacing:.4px">ACCESO PROTEGIDO</h3>
-    <p style="margin:0 0 20px;font-size:13px;color:#d9ced7;line-height:1.55">El código fuente e inspección de <b>Merkadito Karma</b> están protegidos contra copia no autorizada.</p>
+    <p style="margin:0 0 20px;font-size:13px;color:#d6cad4;line-height:1.55">El código fuente e inspección de <b>Merkadito Karma</b> están protegidos contra copia no autorizada.</p>
     <button onclick="closeShield()" style="width:100%">Volver al catálogo</button>
   </div>
 </div>
 
 <div class="toast-box" id="toasts"></div>
 
-<!-- HEADER LIMPIO -->
+<!-- HEADER LIMPIO Y PROFESIONAL -->
 <header>
   <div class="hd-main-bar">
     <div class="hd-left">
-      <div class="search-wrap desk-only" id="deskSearchWrap">
+      <div class="search-wrap" id="deskSearchWrap">
         <div class="search-editorial">
           <span class="ico" style="width:15px;height:15px;color:var(--mu)"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></span>
           <input id="q" type="search" name="catalog_search_desk" autocomplete="new-password" readonly onfocus="this.removeAttribute('readonly');handleLiveSearch(this.value)" placeholder="Buscar en el catálogo..." oninput="handleLiveSearch(this.value)">
@@ -396,26 +417,22 @@ main{width:100%;min-width:0;padding:24px 32px 92px;position:relative;z-index:2}
       </div>
     </div>
 
-    <!-- FIRMA TIPOGRÁFICA MEJORADA: MERKADITO KARMA -->
+    <!-- NOMBRE SERIO Y PROFESIONAL -->
     <div class="hd-center-brand" onclick="go('home')">
       <span class="brand-wordmark">
         <span class="brand-name">Merkadito</span>
-        <span class="brand-inc">KARMA</span>
+        <span class="brand-sep"></span>
+        <span class="brand-inc">Karma</span>
       </span>
-      <span class="brand-sub-line"></span>
+      <span class="brand-caption">Catálogo Digital Verificado</span>
     </div>
 
-    <!-- BARRA PREMIUM DE TELEGRAM -->
+    <!-- ENLACE AL GRUPO GENERAL -->
     <div class="hd-right">
-      <a class="btn-tg-bar hide-mob" href="https://t.me/KarmaDoxeo" target="_blank" rel="noopener">
-        <span class="tg-icon-chip">
-          <span class="ico" style="width:15px;height:15px"><svg viewBox="0 0 24 24"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg></span>
-        </span>
-        <span class="tg-text">
-          <span class="tg-kicker"><span class="tg-live-dot"></span>Telegram directo</span>
-          <span class="tg-handle">@KarmaDoxeo</span>
-        </span>
-        <span class="tg-arrow">↗</span>
+      <a class="btn-group-pill" href="https://t.me/MercaditoKarma" target="_blank" rel="noopener">
+        <span class="gp-dot"></span>
+        <span class="ico tg-c" style="width:15px;height:15px"><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></span>
+        Grupo General
       </a>
     </div>
   </div>
@@ -436,20 +453,29 @@ main{width:100%;min-width:0;padding:24px 32px 92px;position:relative;z-index:2}
 <main>
   <div class="main-inner" id="m"></div>
   <footer class="site-foot">
-    © 2026 <b>Merkadito Karma</b> · Atención directa en Telegram:
-    <a href="https://t.me/KarmaDoxeo" target="_blank" rel="noopener">@KarmaDoxeo</a>
+    © 2026 <b>Merkadito Karma</b>
+    <span class="foot-sep">·</span>
+    Grupo general: <a href="https://t.me/MercaditoKarma" target="_blank" rel="noopener">@MercaditoKarma</a>
+    <span class="foot-sep">·</span>
+    Contacto directo: <a href="https://t.me/KarmaDoxeo" target="_blank" rel="noopener">@KarmaDoxeo</a>
   </footer>
 </main>
 
-<!-- NAVEGACIÓN INFERIOR MÓVIL (SIN REFERENCIAS) -->
+<!-- BOTÓN CIRCULAR FLOTANTE DE TELEGRAM -->
+<a class="tg-float-btn" href="https://t.me/KarmaDoxeo" target="_blank" rel="noopener" aria-label="Contactar por Telegram @KarmaDoxeo">
+  <span class="tg-float-tip">Telegram · @KarmaDoxeo</span>
+  <span class="ico" style="width:26px;height:26px"><svg viewBox="0 0 24 24"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg></span>
+</a>
+
+<!-- NAVEGACIÓN INFERIOR MÓVIL -->
 <nav class="mob-nav">
   <button id="mb-home" onclick="go('home')">
     <span class="ico"><svg viewBox="0 0 24 24"><path d="M3 10.5L12 3l9 7.5V21a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1v-10.5z"/></svg></span>
     Catálogo
   </button>
-  <button onclick="window.open('https://t.me/KarmaDoxeo','_blank','noopener')">
-    <span class="ico tg-c"><svg viewBox="0 0 24 24"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg></span>
-    Telegram
+  <button onclick="window.open('https://t.me/MercaditoKarma','_blank','noopener')">
+    <span class="ico tg-c"><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></span>
+    Grupo
   </button>
 </nav>
 <script>
@@ -520,14 +546,27 @@ function toast(msg){
   setTimeout(()=>t.remove(),3200);
 }
 
-/* LOS 5 PRODUCTOS UNIDOS EN UN SOLO CATÁLOGO / CARRUSEL */
+/* CATÁLOGO COMPLETO UNIFICADO (10 ÍTEMS CON VIDEO DE BILLETES) */
 const books=[
-  {id:0,t:"MÉTODO LÍNEA E IMEI",c:"Método",price:15,poster:false,img:"linea yimei.png",d:"Aprende paso a paso sobre este método renovado en el mercado peruano."},
-  {id:1,t:"MÉTODO TUMBAR BANCAS",c:"Método",price:15,poster:false,img:"TUMBARBANCAS.png",d:"Domina la estructura, herramientas y funcionamiento de este método actualizado en el mercado peruano."},
-  {id:2,t:"YAPE DOMINIO",c:"Método",price:15,poster:false,img:"yape dominio.png",d:"Domina el funcionamiento, configuración y gestión avanzada de dominios aplicados a Yape en Perú."},
-  {id:3,t:"BANEO WHATSAPP",c:"Método",price:15,poster:true,img:"baneo wasp.png",d:"Conoce las técnicas, reportes y mecanismos de bloqueo y protección de cuentas en WhatsApp paso a paso."},
-  {id:4,t:"BANEO TELEGRAM",c:"Método",price:15,poster:true,img:"baneo tleegram.png",d:"Aprende los protocolos de moderación, reportes avanzados y blindaje de cuentas y canales en Telegram."}
+  {id:0,t:"MÉTODO LÍNEA E IMEI",c:"Método",price:15,poster:false,video:false,img:"linea yimei.png",d:"Aprende paso a paso sobre este método renovado en el mercado peruano."},
+  {id:1,t:"MÉTODO TUMBAR BANCAS",c:"Método",price:15,poster:false,video:false,img:"TUMBARBANCAS.png",d:"Domina la estructura, herramientas y funcionamiento de este método actualizado en el mercado peruano."},
+  {id:2,t:"YAPE DOMINIO",c:"Método",price:15,poster:false,video:false,img:"yape dominio.png",d:"Domina el funcionamiento, configuración y gestión avanzada de dominios aplicados a Yape en Perú."},
+  {id:3,t:"BANEO WHATSAPP",c:"Método",price:15,poster:true,video:false,img:"baneo wasp.png",d:"Conoce las técnicas, reportes y mecanismos de bloqueo y protección de cuentas en WhatsApp paso a paso."},
+  {id:4,t:"BANEO TELEGRAM",c:"Método",price:15,poster:true,video:false,img:"baneo tleegram.png",d:"Aprende los protocolos de moderación, reportes avanzados y blindaje de cuentas y canales en Telegram."},
+  {id:5,t:"MONIBANCA",c:"Catálogo",price:15,poster:false,video:false,img:"monibanca.jpg",d:"Servicio disponible en Merkadito Karma. Consulta detalles y disponibilidad por Telegram."},
+  {id:6,t:"YAPE KARMA",c:"Catálogo",price:15,poster:false,video:false,img:"yapekarma.jpg",d:"Opción exclusiva de Merkadito Karma. Atención directa e información inmediata por Telegram."},
+  {id:7,t:"BILLETES KARMA",c:"Video",price:15,poster:false,video:true,img:"billeteskarma.mp4",d:"Vista previa en video. Solicita información y condiciones directamente en nuestro Telegram."},
+  {id:8,t:"DOX KARMA",c:"Servicio",price:15,poster:false,video:false,img:"doxkarma.jpg",d:"Acceso y consulta rápida gestionada directamente por el equipo de Merkadito Karma."},
+  {id:9,t:"ESPECIAL KARMA",c:"Catálogo",price:15,poster:false,video:false,img:"photo_5105256530897996930_w.jpg",d:"Producto destacado de Merkadito Karma. Escríbenos por Telegram para consultar detalles."}
 ];
+
+function mediaTag(b,cls='',eager=false,detail=false){
+  const src=encodeURI(b.img);
+  if(b.video){
+    return `<video class="${cls}" src="${src}" autoplay muted loop playsinline ${detail?'controls':''} preload="metadata"></video>`;
+  }
+  return `<img class="${cls}" src="${src}" alt="${esc(b.t)}" loading="${eager?'eager':'lazy'}" ${eager?'fetchpriority="high"':''} decoding="async">`;
+}
 
 let view='home',curB=null;
 let cfTimer=null,cfIdx=0,cfPaused=false;
@@ -578,7 +617,7 @@ function handleLiveSearch(val,isMob=false){
     </div>
     ${matches.length?matches.map(b=>`
       <div class="ls-item" onclick="selectLiveSearchItem(${b.id})">
-        <div class="ls-thumb"><img src="${encodeURI(b.img)}" alt="${esc(b.t)}" loading="lazy"></div>
+        <div class="ls-thumb">${mediaTag(b,'',false,false)}</div>
         <div class="ls-meta">
           <div class="ls-title">${esc(b.t)}</div>
           <div class="ls-cat">${esc(b.c)}</div>
@@ -696,14 +735,14 @@ function render(){
               <div class="cf-media">
                 <span class="card-cat-pill">${esc(b.c)}</span>
                 <span class="cf-price-badge">S/ ${b.price}</span>
-                <img src="${encodeURI(b.img)}" alt="${esc(b.t)}" loading="${i===0?'eager':'lazy'}" ${i===0?'fetchpriority="high"':''} decoding="async">
+                ${mediaTag(b,'',i===0,false)}
               </div>
               <div class="card-body">
                 <h4 class="card-title">${esc(b.t)}</h4>
                 <p class="card-desc">${esc(b.d)}</p>
                 <div class="card-footer">
-                  <span class="card-status-txt">Edición Digital · S/ ${b.price}</span>
-                  <span class="card-cta-txt">Adquirir →</span>
+                  <span class="card-status-txt">${b.video?'Video · S/ ':'Edición Digital · S/ '}${b.price}</span>
+                  <span class="card-cta-txt">Ver →</span>
                 </div>
               </div>
             </div>
@@ -754,15 +793,15 @@ function render(){
       </div>
       <div class="sec">
         <div>
-          ${b.poster
-            ?`<div class="detail-hero is-poster"><div class="detail-poster-side"><img src="${encodeURI(b.img)}" alt="${esc(b.t)}"></div>${detailBody}</div>`
-            :`<div class="detail-hero"><div class="detail-banner"><img src="${encodeURI(b.img)}" alt="${esc(b.t)}"></div>${detailBody}</div>`}
+          ${b.poster&&!b.video
+            ?`<div class="detail-hero is-poster"><div class="detail-poster-side">${mediaTag(b,'',true,true)}</div>${detailBody}</div>`
+            :`<div class="detail-hero"><div class="detail-banner">${mediaTag(b,'',true,true)}</div>${detailBody}</div>`}
         </div>
         <div>
           <b style="color:#fff;font-size:14px">Más en Merkadito Karma</b><br><br>
           ${books.filter(x=>x.id!==b.id).map(x=>`
             <div class="rel" onclick="go('book',${x.id})">
-              <div class="rel-mini"><img src="${encodeURI(x.img)}" loading="lazy" alt="${esc(x.t)}"></div>
+              <div class="rel-mini">${mediaTag(x,'',false,false)}</div>
               <div><h5>${esc(x.t)}</h5><p>${esc(x.c)} · S/ ${x.price}</p></div>
             </div>
           `).join('')}
@@ -771,12 +810,12 @@ function render(){
   }
 }
 
-/* PARTÍCULAS AMBIENTALES EN TONOS ROSA / BLANCO */
+/* PARTÍCULAS AMBIENTALES */
 (function initAmbientGlow(){
   const c=document.getElementById('ambientGlow');if(!c)return;
   const ctx=c.getContext('2d');
   let w=0,h=0,dots=[];
-  const count=window.innerWidth<=900?18:32;
+  const count=window.innerWidth<=900?18:30;
 
   function resize(){w=c.width=window.innerWidth;h=c.height=window.innerHeight}
   resize();
@@ -784,9 +823,9 @@ function render(){
 
   for(let i=0;i<count;i++){
     dots.push({
-      x:Math.random()*w,y:Math.random()*h,r:Math.random()*1.7+0.6,
-      vy:Math.random()*0.4+0.15,vx:(Math.random()-0.5)*0.25,
-      o:Math.random()*0.38+0.14,pink:Math.random()>0.45
+      x:Math.random()*w,y:Math.random()*h,r:Math.random()*1.6+0.5,
+      vy:Math.random()*0.38+0.14,vx:(Math.random()-0.5)*0.24,
+      o:Math.random()*0.35+0.12,pink:Math.random()>0.48
     });
   }
 
@@ -801,7 +840,7 @@ function render(){
         if(d.x<-6)d.x=w+6;
         ctx.beginPath();
         ctx.arc(d.x,d.y,d.r,0,Math.PI*2);
-        ctx.fillStyle=d.pink?`rgba(255,95,175,${d.o})`:`rgba(255,255,255,${d.o*0.8})`;
+        ctx.fillStyle=d.pink?`rgba(255,95,170,${d.o})`:`rgba(255,255,255,${d.o*0.8})`;
         ctx.fill();
       }
     }
